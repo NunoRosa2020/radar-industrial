@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-31T13:10:35.701084+00:00",
+  "updated_at": "2027-01-01T13:42:15.012086+00:00",
   "items": [
+    {
+      "id": "7e7376f39d30ac",
+      "title": "Trump fecha mercado automóvel dos EUA à China por pelo menos 15 anos",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORlRYSWNvbjVzRm9JX3AxMlctTHB3akozWFhEM2hueW5jd3gtM1NscVJ3TTYzTFFHWF9yRnNGazl0WUtmWWhVVk9PZDEzQ3NtQWJ4TG1wMks5RFVOdTRqVjFKZDhnN1NJN2pkc0hMdzdhNlA5R2NYajFWelJjNWpQQk02dVZ4MGVmbmpWS1FaX3JSNG1ieWFJem1SNDNleFJDeS1uSFI4ZlFrZXAwc2pXcjB6TWI?oc=5",
+      "published": "2026-12-31T19:30:00+00:00",
+      "publisher": "Notícias ao Minuto",
+      "country": "Internacional",
+      "sector": "Automóvel",
+      "summary": "Trump fecha mercado automóvel dos EUA à China por pelo menos 15 anos &nbsp;&nbsp; Notícias ao Minuto",
+      "verification": "A validar"
+    },
+    {
+      "id": "6b8460d1489c39",
+      "title": "Investissement chinois en Tunisie : 5ELEM prévoit une usine de 450 emplois",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa2pEbnFNdEpiVndpeUJ3UVo0dnZybHBYaURFclZZUVlma3JlSlZfV25KNzZBaFlQd0RJQ3FOTDktVF9hbXZfVllfUElINEhpaHRXOVFUMjdfc1JGX1FKc0Y1cWtqYUJkekhyLVI3UUppenR5cnRnelFhUHpSdWw5T0JTa3UzVEQ2YWo1UWZ2ajk0aUlIQmlhNFUxSDR3cURfcGI5S1JyWkQ2MExIWHpuTUVJbl9QR1VHX3JDeG1Vc2JEdw?oc=5",
+      "published": "2026-12-31T13:37:26+00:00",
+      "publisher": "Webmanagercenter",
+      "country": "Tunísia",
+      "sector": "Indústria geral",
+      "summary": "Investissement chinois en Tunisie : 5ELEM prévoit une usine de 450 emplois &nbsp;&nbsp; Webmanagercenter",
+      "verification": "A validar"
+    },
+    {
+      "id": "a1b8c74e59b509",
+      "title": "China dá \"murro na mesa\" contra bloqueio automóvel dos EUA",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHNlcHhtcDYzWG5XbERhR2I2eEpiVDVXQU8xSzI1cHJiZ2I4VzEzNmg3T3ZHMnNXSFluc1d4MjNKM0cxWkkxVVR3WUZGQ2FsVE12czFnRmkyNDZJa0NTN3NNMlp6Y1Y5a2lxSGVHSm8tUldGaUYzTTZTX0laZE1mWWdjZ2FrQQ?oc=5",
+      "published": "2026-12-31T13:02:49+00:00",
+      "publisher": "Revistacarros",
+      "country": "Internacional",
+      "sector": "Automóvel",
+      "summary": "China dá \"murro na mesa\" contra bloqueio automóvel dos EUA &nbsp;&nbsp; Revistacarros",
+      "verification": "A validar"
+    },
     {
       "id": "ac21cfc6e473c1",
       "title": "Industrie : Un groupe chinois envisage une usine de 450 emplois en Tunisie",
@@ -24,6 +57,17 @@
       "verification": "A validar"
     },
     {
+      "id": "c5e3b16000c871",
+      "title": "Le géant chinois 5ELEM envisage l’implantation d’une usine en Tunisie pour exporter vers 3 marchés",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdmZLVDZnMlVOT0lpWTFEWi16VHBqaG14UlpfNVN0cUxvSVFoOHVjRUZGVnNlT21tSENDY3k5aWZZemswVE1aRzg1S1BXcHphLXpaYnVTSzhkdThnZE56TjV1c2liWUF4bTNrRFhPSUZiQUhzaWN5SGR2SUJwdWtvS2dpeTNQdTNONDVkWkxOM0J1TUhrTG83S3FPVmdvaDBrVDZNM1hhOVFscmdQXzhObWFEUFJkSTRFby1nTUJ0YlJBcldDSzV0RldrYUhQcU0?oc=5",
+      "published": "2026-12-31T09:25:59+00:00",
+      "publisher": "Entreprises Magazine",
+      "country": "Tunísia",
+      "sector": "Indústria geral",
+      "summary": "Le géant chinois 5ELEM envisage l’implantation d’une usine en Tunisie pour exporter vers 3 marchés &nbsp;&nbsp; Entreprises Magazine",
+      "verification": "A validar"
+    },
+    {
       "id": "dbc4d55ce67b7b",
       "title": "5Elem : un projet industriel chinois de 450 emplois à l’étude en Tunisie",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sUy1YUXlmQmRCNzBLVlFGdVhlaDRCR2ZGRzVCX1JZZEhrVUMyUFo1WEVTa1dSaHVaWldCazNhTTJHSjBVT05LMDEzaTczR0E5ZEpoQnJyTzIzWllfQ0tWUUpOa1lrNmtRVGpHa2xKaUZWajF0ZmNUeXJ3UEpOQQ?oc=5",
@@ -32,17 +76,6 @@
       "country": "Tunísia",
       "sector": "Indústria geral",
       "summary": "5Elem : un projet industriel chinois de 450 emplois à l’étude en Tunisie &nbsp;&nbsp; Espacemanager",
-      "verification": "A validar"
-    },
-    {
-      "id": "c5e3b16000c871",
-      "title": "Le géant chinois 5ELEM envisage l’implantation d’une usine en Tunisie pour exporter vers 3 marchés",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdmZLVDZnMlVOT0lpWTFEWi16VHBqaG14UlpfNVN0cUxvSVFoOHVjRUZGVnNlT21tSENDY3k5aWZZemswVE1aRzg1S1BXcHphLXpaYnVTSzhkdThnZE56TjV1c2liWUF4bTNrRFhPSUZiQUhzaWN5SGR2SUJwdWtvS2dpeTNQdTNONDVkWkxOM0J1TUhrTG83S3FPVmdvaDBrVDZNM1hhOVFscmdQXzhObWFEUFJkSTRFby1nTUJ0YlJBcldDSzV0RldrYUhQcU0?oc=5",
-      "published": "2026-12-31T08:30:08+00:00",
-      "publisher": "Entreprises Magazine",
-      "country": "Tunísia",
-      "sector": "Indústria geral",
-      "summary": "Le géant chinois 5ELEM envisage l’implantation d’une usine en Tunisie pour exporter vers 3 marchés &nbsp;&nbsp; Entreprises Magazine",
       "verification": "A validar"
     },
     {
@@ -57,14 +90,14 @@
       "verification": "A validar"
     },
     {
-      "id": "d37736891865e4",
+      "id": "544bea2648499b",
       "title": "Gigante brasileira de tecnologia investe R$ 219 milhões em nova fábrica e prevê iniciar produção em 2027",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX0pqZjZRRnRfMzlQQ1ljVVdqLWRBanpMSlB3bTBYZm1hMVNZeEw2M0MzdXpPU0Nra1dySXNmQVdmaE81MjkzUW9jQXAwcExtX0FXdWd0SklxQl9DODBZYkNpZVY4U2NGUVgyVlRxeEhDa0VtNXNxVjc3QlNpSnIyYmNLRy1fd0VmWEF2dzFpeWNWVDlkdTY5NHp5U1ljZEhTTHhjcFJVSDZ3aEN2WG9CX24xaFhtMHJjNWxnbnVyMnRRSHpLUGowZG9fV0lDNDBpT2c?oc=5",
-      "published": "2026-12-30T18:15:26+00:00",
-      "publisher": "Maringa FM",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVE1DYmVoQ0hacFBjT1QtVnM3QU9TV0M3MnQ4VFd4V0kyN2FxNWxWdDhBYXJaQ3MzRlpYTFBBNGREeUY0SEgyRHRONjJ4eldoanlEci1CRU5GakNPVXpGUmt5SUQ0alhOYWktMzR4ZDMxWkk0My1hRnJOamtJTEVQeE85LXJicERuZ0pWMk9qNDZPd1ZoWU9mZm12eXZiRXY1Q2ZsS0FHM01HMXZyZnNoQkRiLS1nR1NEZG5taWs4aGVucTIzazZ4V0loYzVFRUxrMldmajRYOXdJUkgy0gHiAUFVX3lxTFBWSS1YdW14X2t1TlJLQzdya2EzdGhXTHRDR21aakJFUU9yclQ2dEpmMjcwZFlXSU9MOUFMMy1UYzZ1YWo4S1N2dm5NOW05Y3R4dUVpQW5TWTJSNTd6V0laUHc4OTAyNU9jd1RldG9IVU1Ed2h5aFQ2TzJ4WVozWEhfLU1QbUV5NE5sTlJJWGxGdTF3VUhmMkctZE9RaEg1WXhaUktqZmloZGlnTmx1b3ZIZkRrTktqRUx6TUF2Zmd5emFtMDA1clpzaWxnR3lPTFVpdjZPNkthNk13aGJmdjZneFE?oc=5",
+      "published": "2026-12-30T18:15:00+00:00",
+      "publisher": "GMC Online",
       "country": "Internacional",
       "sector": "Indústria geral",
-      "summary": "Gigante brasileira de tecnologia investe R$ 219 milhões em nova fábrica e prevê iniciar produção em 2027 &nbsp;&nbsp; Maringa FM",
+      "summary": "Gigante brasileira de tecnologia investe R$ 219 milhões em nova fábrica e prevê iniciar produção em 2027 &nbsp;&nbsp; GMC Online",
       "verification": "A validar"
     },
     {
@@ -90,17 +123,6 @@
       "verification": "A validar"
     },
     {
-      "id": "cb6a3db994858e",
-      "title": "Carros elétricos e híbridos em força: marca chinesa vai lançar mais de 30 novos modelos em 2027",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSEdXV1ExOTBCOGpqLW5iWENLTFl2WVBOMy1tY1B0aWxJUVFLTzVSaW95OXpBdlBaR0lsb29zRDY2dlFxNEluOUd0TG9ybGJSLW1td1JwVHBIeFY4OHBsMmJITzlPMXl2WGRHSldYMmE3b05ackRnQVJJZk5qVUxCSkxOZzQyUkxscG9DQ1g5eml3SjdHR0lFcXhjUktmOFpnc2ozQzZONXFhVkhuYjNaZ2hOZ1J1bmVpUnpfVGNYN2JoMldWVWk5VVFkZHQzaE00bURTOXNfbGp4UlZiSjlQWVNEbHlMSTBVRk1fX3RaNVRRYlZBN2x6V1Bta215TElw?oc=5",
-      "published": "2026-12-30T14:04:56+00:00",
-      "publisher": "Away - IOL",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Carros elétricos e híbridos em força: marca chinesa vai lançar mais de 30 novos modelos em 2027 &nbsp;&nbsp; Away - IOL",
-      "verification": "A validar"
-    },
-    {
       "id": "64c81e59d3ebd2",
       "title": "Navarra declara inversiones de interés foral la ampliación de la planta del Grupo Virto en Funes y la nueva fábrica de Ulma en Galar",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOeE4yYlJoWk5fUGlHRWh4ZHh2TUt5REpoX3FFc2tLcmt4VUtNeEZhbExwN3AwbW5ZQnA0WDM4RUxVVk1YSVBRdDVwc21BbWxUSTRGX1Nfc0FWbS1JYlNYT0ZGSHljaUVZckxfcVFzOTZiWFplc1NXamVqTzVUeHdJaVJLT05SQ2tFWkZsYUJxbVVqYVh4dTlYS3Nmcl9MX2czd1dhRkNrWmNnVWQwNldIcFpOT2oxQkdPZWFJV0dwZzVERGI3TG5zeTdqS2Q1Q1ZJZldZeVFaTG1hX3ZyYzROdS1OdF9ncndKYks1czZIdlhRbEI4dTNBSWxmb1h6NFJFSzUtTw?oc=5",
@@ -120,6 +142,17 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "Autoeuropa investe mais de 220 milhões de euros para produzir veículo elétrico da VW &nbsp;&nbsp; 24 Notícias",
+      "verification": "A validar"
+    },
+    {
+      "id": "a6c9f6f56ecd04",
+      "title": "El grupo vasco Ulma destinará 10,2 millones a una fábrica que creará 50 empleos en Galar",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamFiVFNnSHRidlFvM1BJa09lWHZramcwc04wRkJ0bF9KMVRmUDNQRjNUQUFaeDhGeTRNaXpjSDhqZTFuM3U2c3k1U1N0dVZ6S2tTc29XQnVyS1ZZVHdXa0JWdU5YY0F2X0JldHdJWXhwbGg5NWRCd1E5b1hVSUFRaVIwU2h1SGM3SVRUWXRxYXY3UFA5QzNWXzRVR0QyWnlQZHVkSDQxNlc4V1Q5NVROT3FVcw?oc=5",
+      "published": "2026-12-30T12:07:24+00:00",
+      "publisher": "Navarra Capital",
+      "country": "Espanha",
+      "sector": "Indústria geral",
+      "summary": "El grupo vasco Ulma destinará 10,2 millones a una fábrica que creará 50 empleos en Galar &nbsp;&nbsp; Navarra Capital",
       "verification": "A validar"
     },
     {
@@ -153,17 +186,6 @@
       "country": "Portugal",
       "sector": "Moldes e ferramentas",
       "summary": "Setor dos moldes precisa de “intervenção estruturada em várias dimensões” &nbsp;&nbsp; Diário de Leiria",
-      "verification": "A validar"
-    },
-    {
-      "id": "937052f0649f05",
-      "title": "Una empresa española inaugura una fábrica de 15.000 metros cuadrados en Galicia: invierte 20 millones de euros y duplicará su capacidad de producción",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOQU9KdzRhdlN0ZngybVB6a2xDTlBSTUZVZFJGaF9aWlNYaURmTFlMd3p5WG8xLVN0Ql94ZlFCVTlHR1NBLVdWVWJ6clpISFl2R0lqUHVUWTlyekVjN09qS29Uc2R1bl9nNThpQTJERXdwbFVRblVwNHNDNGdyQ0R2Q1pIWG5pODNOODlsa0FIQ196bk5xT1gtQUJSNFhRQXhETzJ6R0lPVmc5OFh1bDhhY3RPT0RMZU5rS05zNUFZUXVpMmhQWEQ5TjBEai1OWkl6WUo5UEFHSVcwM0JLX3ZBYnFzUXc4X3lTWVlSZ0w5cDZfeHYzVGk4ZXJHT1JYYW80aDJ0enhsVmRhUVV1WndEMmNEdm9tVENvR2NLQWF3Q05iSzdl0gG_AkFVX3lxTE01R3VHZFZSem1URGM3TjdmbHRwc2cwTG02S3F5THdzLTUycjAtZm4tRHg2WnR3c2g1Y3ZKSER6dXJyQmhscFVXVTJYaTFxTENqdWpqTTRyXzJ4a1Vxb1lIbjNvWEpKNGs1S0Q4Q0cyUjVfN3NtWER3QjY5anMxT3o5OV8yd0s4TjlPZXBtMExxWHlkTTRUNFlKaWFxT2FMYlRuVGFudG5PQWhxdTUxdjBJZGN3U1REQ3BneHZ5cnJRcFl4MWtRcGVQNGFBbFZkWjNWSW5JMzl2cV9OVWthdF9zb3V3MlpQVE9vbmdvMmhDeEtKcm9CcUl4b0lQYnJxS0xlS0tkdHdaOGw0bjlfcFFtMjE0VnNrNjF0c1BXbEtQZGx5MFNURmY2WVl0VU8tbHBnMW5xdkg0cER3UE92TWs?oc=5",
-      "published": "2026-12-28T16:12:10+00:00",
-      "publisher": "El Cronista",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Una empresa española inaugura una fábrica de 15.000 metros cuadrados en Galicia: invierte 20 millones de euros y duplicará su capacidad de producción &nbsp;&nbsp; El Cronista",
       "verification": "A validar"
     },
     {
@@ -233,17 +255,6 @@
       "verification": "A validar"
     },
     {
-      "id": "f032f67a96fcb6",
-      "title": "Investissement industriel : 24,5 milliards de dirhams de projets approuvés, mais combien d’emplois et de valeur ajoutée pour le Royaume",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbTlwZnBybkVxSl9DSF82d29fNlRuZWZzd25ZeVZlVldiUk90c2VfUDBydWpCa3ktYkRKWXh4U05zNmZlc2F6cFlJYkJzRDFWUWR2eHI4OE9zRi1BWmZxb2ZqQW0yR0ZLQ1RWZW91TDZGcFkyYWNoempWVVlSOC0tQks1RjlrQlRndjRwQ3VYZHBweVpOSy0tanRjQ2wzaVU0UzhKckplZDZad0Q4RDVSclZMdk1iRl9POU1reHFFa0FOWFFhOVE5dkxKV0lZaXNGcEV3Rzk2ZzJCM2sxcTZxY2o2bFQtMHkyMjNGekRGc25jemcy?oc=5",
-      "published": "2026-12-26T09:48:19+00:00",
-      "publisher": "Industrie du Maroc",
-      "country": "Marrocos",
-      "sector": "Indústria geral",
-      "summary": "Investissement industriel : 24,5 milliards de dirhams de projets approuvés, mais combien d’emplois et de valeur ajoutée pour le Royaume &nbsp;&nbsp; Industrie du Maroc",
-      "verification": "A validar"
-    },
-    {
       "id": "2fc21d1601fb13",
       "title": "Tunisie | Investissement : NAFFCO étudie une implantation industrielle",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nakZIbFpMd2pqWEFfR1VoZVBpdHhBQTRzWlMtSEJ2OWlBSVFnNlpkSGJpdWtvOGNNYU9TclZWdm0tcW4tMndxeWRmRl9TQ0Q2ZmZQWGlwZVhRcmNkLXNBR2k0TkllalNocERJVWJn?oc=5",
@@ -288,10 +299,21 @@
       "verification": "A validar"
     },
     {
+      "id": "22d412e9ee1cac",
+      "title": "Fábrica da Stellantis em Mangualde bate recorde histórico",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMExvYWI3aEtvY1hsbmRlbHZaN3RkN21OYTFCdkF0ZHZ4M3Y0RVJrbHJiOU1Za0RiSjZpZ2NJUWpwLUpWLTRvN3JnQWd1S0o3ZW5ydHRxTTROd3pMS2tIVDM1Q2hrRHdHbXM4VFRYc2V6MTRkV3ZFb0RsMjd4ZU5ubThmTjZGbEFoRWtRUHhVeGc3NkRIYldQdENJZlBFUjlUMjdNcGF4VGU?oc=5",
+      "published": "2026-12-23T08:00:00+00:00",
+      "publisher": "LUSA",
+      "country": "Internacional",
+      "sector": "Indústria geral",
+      "summary": "Fábrica da Stellantis em Mangualde bate recorde histórico &nbsp;&nbsp; LUSA",
+      "verification": "A validar"
+    },
+    {
       "id": "35aca3b7336861",
       "title": "As Cortes pedem ao novo Governo fundos para a automóvel de acordo com o peso de Castela e Leão",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYS1nXy1zU3FaWTNtVVhNU1NjRk9XeUlTLXY3SXNLajZQTEFyYXFzQ1Q2Yzlrb2FyRGdYUTVncF84ZTJ0MFpueW9GVk1BOWtUalc0LU9sZ3FBZmMycVVoR1VIdkdGNVRnVW5ocUFlc0hkNlJIUzNGdktyTkUySnpSWjFqRS1DNkRUVnVUVlhoN2lrZ2Y4U1FwNngyS3p5T2tmNzVvYmlxTlVlblJwcEJSa2wyZUlkX240NFdQbW9vSTZrOUpOa3NlOTVwVUJEMk9BS3RJedIB2gFBVV95cUxOMlB6S3JJbjE4ZGYtUk9jd09ZYWdRUWdlcEdTMGlZWTYydW1ZUlJtb3lZdnFWc3prX25yZFZCeDZxeXZnWURmMTdQb2dwd0lkSzN1VF9oNEFUOHY4NzgxdjYwTUNRbld6eGFnZkNFcVg0ZmhldjdDYW43T0pvVXd1TWJGb1VyMGhlYVlVaUpBeGZqeVdNRFlvZ3hBODVhSWJxaVVsZ20yUFppNllYMWJJVUpvaEwzOWp4b3pKVnFjZlFGeGVNVWY4OGJlaC1XLVFoVk53a3NvWnFpUQ?oc=5",
-      "published": "2026-12-23T12:04:29+00:00",
+      "published": "2026-12-23T08:00:00+00:00",
       "publisher": "Demócrata",
       "country": "Por confirmar",
       "sector": "Automóvel",
@@ -343,17 +365,6 @@
       "verification": "A validar"
     },
     {
-      "id": "082e3fe70ffa53",
-      "title": "Europa: mercado automóvel cresce, mas indústria está em crise de competitividade",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2dJd1JxcmlWSE1tTHI4Vkk3TlJWOVZEaG9wVGYxMUliY2xycFQ1c3Atd3UtbnpqUU5CSVBNRmNsakJMVDB5UVVtcC1EOE0ycm5yUndmQnlwMTZlOU11c3dIcEZ2MmFtUkpkdng1UlhBSERHalJWY05xcU53bzViYU52alNlU1V0b3dsZlF1WVFPMTNCV3pUNE5jV1VMLVJGdEVoakRISEFhR2dYNkRUNW4yWQ?oc=5",
-      "published": "2026-12-22T06:58:55+00:00",
-      "publisher": "Euronews.com",
-      "country": "Por confirmar",
-      "sector": "Automóvel",
-      "summary": "Europa: mercado automóvel cresce, mas indústria está em crise de competitividade &nbsp;&nbsp; Euronews.com",
-      "verification": "A validar"
-    },
-    {
       "id": "ed70fefd4fcd01",
       "title": "L'Égypte mise sur les capitaux étrangers pour renforcer son industrie pharmaceutique",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT09PZUxvWUI0RXE0WTl6NTJiMzQySTRxWVFaSzlHTzM3S2J4R1FSaFBJOTZKRkJJelZYQlVRQjAwT0JZMFJfVWdaUF9XVVZ6QmpPa3paTUNOTTFMemplaUZJb3Y0aHRNbFNSeG9mLUxVZ2puU0d3RThranVMZFRDbzlMak9qSkRTOGRsUXlwVHNjYll1azEtQk14bjdNZm9Ed1lobDdoTXU3OVZoQ2FtOTIxUTFEaDd2LU1FeEhWcWVLVW5JeTZsaDNmZmR5NC1OY1V0d3llVDNEN3lwdHk0?oc=5",
@@ -365,25 +376,25 @@
       "verification": "A validar"
     },
     {
-      "id": "6d25c963744de1",
+      "id": "6670f47241bfb7",
+      "title": "Empresa portuguesa cria máquina que recupera plástico que normalmente acaba em aterros",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbHd4Y2hHVGxGNk1QWDM2YjZ1TTh0c3NLVXh4VHFhUTlNblFoR29Ud3hBeUY1OWxna0taMlFVRVhMc1pZWmpRcXAxbHV1WWJkU29EeklqaFpLU1ZzM3ZYMXpsUzNlcHpiUFRZTWZOa3ZTRHM4Z1BPVDUwX0NkaHVFMDlBZ2xVY1dfYi1PVWtWYzBXVUF5c0ZTUkZLeXRHWnVTUXdDQzF4cTlwdi1iWHpxODRMdW5qSWpLSHdsampTdFE0NWJ0ajQ3TlVURGZEVmk4OW1HV1doUFVUXzJzVFNzdEpRdVZpcWZGZ2hYdDFEMWF6aGJaT2NGSWJxUU9FYnVMM3Qtd0d3UHlPN3Y3Q2cyb2J6OA?oc=5",
+      "published": "2026-12-18T08:00:00+00:00",
+      "publisher": "CNN Portugal",
+      "country": "Portugal",
+      "sector": "Plásticos e injeção",
+      "summary": "Empresa portuguesa cria máquina que recupera plástico que normalmente acaba em aterros &nbsp;&nbsp; CNN Portugal",
+      "verification": "A validar"
+    },
+    {
+      "id": "74e75910794dc1",
       "title": "Portugal quase iguala Itália na produção de carros. Estes são os números",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1ZJblB0NDM3cURDazltLUxlUGt2RnV3V0tHT1I4eDlqYzl6RHBxNVhkZS1HdjFIVi1odUFWZDNRc2dVY3ZNMjV1ZmEzRWpBbVJXSGpiTWtmMTJoRm55WFNtWmh3UWhmYTJfT0prRFlVSXhZZ3F0a1F4LWlST3F2cWFqQWs4bkhJWXpVNEZYMHR1aWVydmFfLTNnWWFWWlp2dHhpTkNhRElrRG9Ca0RidFlYc0lsTGNt?oc=5",
-      "published": "2026-12-18T18:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORDhUV0J0M3BmSTNtUEd5LWpCa18taTNXbVA4UVNZS3dzamJiNEVjTmtIODFrcmpjdjgzSWpHakpVTDRsMlhOcFVxOG9vM1JPU1M1QmdyQWw5VDg4WjFud0NpN2FIMDJTQmJ6ZE1WVXlTR2hqWDduY3FCODluT2h1bnBCLXZGZzd1aDJPZEc1bml4amdVRDNrZEcxYzNiZi0teUFhQV9WRmFwUkZ4d1F2UFNhbldRQQ?oc=5",
+      "published": "2026-12-18T08:00:00+00:00",
       "publisher": "Notícias ao Minuto",
       "country": "Portugal",
       "sector": "Indústria geral",
       "summary": "Portugal quase iguala Itália na produção de carros. Estes são os números &nbsp;&nbsp; Notícias ao Minuto",
-      "verification": "A validar"
-    },
-    {
-      "id": "991a1ca6a04909",
-      "title": "Empresa portuguesa cria máquina que recupera plástico que normalmente acaba em aterros",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNVRfY1ZoaHJfYmU5eHdwc19Jckx2QzBnVnJwU3J0WmdVNC1uLU8tTFdFVm1ySzE0TnhBYXprc2NqQXF2ZUhRZlZxWkN3WF8teGc5WWpZR1gxb3Fxblp3WWpWM1NETjA4dWJzMjJES01ULVdBaC1td0REUTRSaGNRR2JlY2IzY3JXSkNkNlN6Q2NrRHlKZ3Z5cnM5ZlN1NG9DTm5JMUtTX1NjbnRCbVhobVc4R1h1OEI0S0tBSXQ3bU9mU2tqQmhWaDVEZnowNmVGMHFxUGgxUXc0RzJLckowMk5kU2x4SnJFYUd0bjBqVlptTWswYXlUUmsyWGZvU1Fvclp5UmxHR1FYOUI5c3laLVU0Rmk?oc=5",
-      "published": "2026-12-18T10:45:00+00:00",
-      "publisher": "TVI",
-      "country": "Por confirmar",
-      "sector": "Plásticos e injeção",
-      "summary": "Empresa portuguesa cria máquina que recupera plástico que normalmente acaba em aterros &nbsp;&nbsp; TVI",
       "verification": "A validar"
     },
     {
@@ -453,6 +464,17 @@
       "verification": "A validar"
     },
     {
+      "id": "dea450e4a10a2c",
+      "title": "Apresentação",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORmJ0VjFoMkJGMkcxVzlvcDNUMk5yRXgwVXdKY0dfVk1rX0dBR25HNnc2QU9TVnhnR284OWw1ekM3TFJjbmNaYVJmdzgzbGdFVlg4M0RobW1WdUU0am95d1hGakNSNkFVM2NwT3JTWTJnX3BiTU92MllydHBGMXR3TnMxX01CdXZmY2xTeGgyR3c0OEhvVUJkUTRxSjZxVjFvMkltTDc2amRLc0QxQlJNdHp5bw?oc=5",
+      "published": "2026-12-16T08:00:00+00:00",
+      "publisher": "CM Marinha Grande",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Apresentação &nbsp;&nbsp; CM Marinha Grande",
+      "verification": "A validar"
+    },
+    {
       "id": "bba734c076503b",
       "title": "‘Sangria’ na indústria automóvel europeia continua: CEO da Volvo diz que a situação na empresa é “crítica”",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMHNoNGFYWXd1UzFFQy1Wb2hqcVpzWER3ajl3bzhzb0pVTll6MjBlRlhJckc0M3k1SG8wNDlHX0NoYmV3UXdsU0NwQ3d0ZTNwbmRDS25pSTBqNmdURXp5YVhoT2FJNTM0Sk91QW5uUFJvOEtpMnNrYXNUUTJKQUw3bFIyTzZwb0FPQkMwcGZ2NXAtY3N0ZWQ1YnJxNzNIUEtmZndKVmd3Z093VmROWkxsdkdxY1AtaWpmU1lhakpfVVFJcHlJaEFFSW82YzhNbnpCWFRSMmxCY0pycllwUEZKdGdhQUc?oc=5",
@@ -464,14 +486,14 @@
       "verification": "A validar"
     },
     {
-      "id": "dea450e4a10a2c",
-      "title": "Apresentação",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORmJ0VjFoMkJGMkcxVzlvcDNUMk5yRXgwVXdKY0dfVk1rX0dBR25HNnc2QU9TVnhnR284OWw1ekM3TFJjbmNaYVJmdzgzbGdFVlg4M0RobW1WdUU0am95d1hGakNSNkFVM2NwT3JTWTJnX3BiTU92MllydHBGMXR3TnMxX01CdXZmY2xTeGgyR3c0OEhvVUJkUTRxSjZxVjFvMkltTDc2amRLc0QxQlJNdHp5bw?oc=5",
-      "published": "2026-12-16T08:00:00+00:00",
-      "publisher": "CM Marinha Grande",
-      "country": "Por confirmar",
+      "id": "cc2563eaa2a3f8",
+      "title": "Sines reclama mais investimento público face ao crescimento industrial",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmI1c29lek9ucFlScWd0bGhiSFZUdHNwTzZpb1d0MFhJeTlIMjJaMnpLMmk5TFVmdEtOd01iNTUtMVVxcVVWaGJUVFhQSmFDZUk1SU9UR0xEY0o2WWhGYVNGcXZWZzRDMTdkTDE5bFJ0WklyMUsyMWtFV2Z3bmI4S2MzR0FUYUJPMTBGMmhEYnFSdlMxWWw2V2c0c2Q4c1Mta0otLXl2Vzk2QQ?oc=5",
+      "published": "2026-12-15T22:33:11+00:00",
+      "publisher": "Alentejo Ilustrado",
+      "country": "Portugal",
       "sector": "Indústria geral",
-      "summary": "Apresentação &nbsp;&nbsp; CM Marinha Grande",
+      "summary": "Sines reclama mais investimento público face ao crescimento industrial &nbsp;&nbsp; Alentejo Ilustrado",
       "verification": "A validar"
     },
     {
@@ -505,6 +527,17 @@
       "country": "Espanha",
       "sector": "Indústria geral",
       "summary": "Piedrafita Systems ampliará su capacidad industrial con una nueva fábrica en la Comunidad de Madrid &nbsp;&nbsp; Aesmide",
+      "verification": "A validar"
+    },
+    {
+      "id": "96b2ebc50f8fe0",
+      "title": "Volvo inauguró una nueva fábrica de camiones",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQem9WVnpQYUl5MHdMVTRZRk9JWGJGZjdFR0hHV0VuQWhXbTBfTjJnYWIxT1pqMFZjMnJFUFY5RjR4Z1h6MUtNVE9lRzllTWZvMzdZemxFdEp4WjNzLXJhUnN3X2I5aEVSU3RoRS05UDdKSWs5VDl5MUlsWFZUQTNlR0FZcmtlX2lVMjJzOUpnS24xUQ?oc=5",
+      "published": "2026-12-14T11:12:55+00:00",
+      "publisher": "Transporte Mundial",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Volvo inauguró una nueva fábrica de camiones &nbsp;&nbsp; Transporte Mundial",
       "verification": "A validar"
     },
     {
@@ -651,17 +684,6 @@
       "verification": "A validar"
     },
     {
-      "id": "f2166b85cb0968",
-      "title": "Gobierno y FNC acuerdan una inversión de US$ 14 millones para fortalecer la producción nacional",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHFFeG1yeHJTTkVDRG9UZFNDUWJ6VEpPQW1QR0J4My1iVkpKeF9tZHU3NkVDVmxSekhYRnpfN2VJV0xRLWxPd3ZmN3ZvLVZQaDJmZm1zTGpaeGdLN3lsREpSYTFLSDdIRUp2SXRnY096cjZMRzBnRkdpSkE0QWVnV2tIRTl1dzVXb2R0S1poWC1nMkE?oc=5",
-      "published": "2026-12-08T08:00:00+00:00",
-      "publisher": "GUB.UY",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Gobierno y FNC acuerdan una inversión de US$ 14 millones para fortalecer la producción nacional &nbsp;&nbsp; GUB.UY",
-      "verification": "A validar"
-    },
-    {
       "id": "3c2c6b9bd836e0",
       "title": "Indústria automóvel europeia perde terreno: pode ser salva?",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWpfd3kxNU5mN2RqcS1VMDZNTm14cWs0T2VhbVRxZk84QUhZLUJOX2dfNktrZ1d3ZUdTTDVDcTQ4QkFuVVNqRGkxaDlWbGc5RDBBRjk3NWlURlBNQlluZ1JTSzRJbmt3NnE1NmVRQlJJZkRXTnljU0pHWkZ2VWJTRlc3Znd3TW03dHA1YUw2SDJGb1p4Z1BN?oc=5",
@@ -772,17 +794,6 @@
       "verification": "A validar"
     },
     {
-      "id": "534141e506667d",
-      "title": "BYD vai com tudo e quer fabricar um milhão de carros na Europa",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTUpZdlMxMnVEaEdoRlFrTlNtVHlwTlJHZzV5N3M1UkJkZDJvOWlyTkRXVFNFVjZId1VQMUtWZEw3SnZrV3FkNUdUalM0U1JSUU01UFNtQVhMM1l6ci05alcwaDN5emd1YVktUlBzZkIwU1ZwekRhVGJlWGxFTWFYQ1ZWbmcxUFdLQVlaSzVpZDZpUU0?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
-      "publisher": "Razão Automóvel",
-      "country": "Por confirmar",
-      "sector": "Automóvel",
-      "summary": "BYD vai com tudo e quer fabricar um milhão de carros na Europa &nbsp;&nbsp; Razão Automóvel",
-      "verification": "A validar"
-    },
-    {
       "id": "002b1563b3de14",
       "title": "Toyota refuerza su apuesta por Argentina con una inversión histórica de más de 1.700 millones de dólares",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWTI2Z2xUYVlNQVE0bjNKM0t4YTV4WVdJNHR6aEY2N0pJZFRsakhoaldTbTVITEpraVljcHVMZkNaRFJjcGlfOHU4MnVVRjAwR25vMTNNS0JDa01yVVBLRlRWNTBqU0NVaW5RdS1vdk9oRjNFajJ4WDBhX1BZX09DRDhka1Y3ZUlVYy1XbE1yNXd4OEVDSzctRzdOczRDTE9ZR1F2LUZJajBtb1dndGhYR2JNTU10by01T0Y4bTYxanFUNzZJeGVWek82WmlnTzFIVlM2UkUwc3JVYzhWdUNGLVFPek5XeGlQMXJyctIB8gFBVV95cUxOU0w4WkwzS0Z3S05DemIwMExyMEV1eFI0U0FhZVRkZFBWeE0zZ2lXWEQ5eUJwQlc5ZTBzRV94NTRxdmtKM1Y2TDY2MEwwNURQLU5GSnBQd0FMdkxIalB6VnlvQzc1bDUxbEpIS29WZzY4QXBJMzg2X2pHa0lTcE9qd1VJdi1ZNE5FWjZpWi1lWUhMdnMxN3VIeVZ2MEFDaTcweGtKOTBXbFFMLTNPRmEzWXBPdXpNdzFQc3Vncy1WN1JCX05ROW1yT0VxRzdraVBaZzYzeS1QS1VmLU1oU3NXTVkzZnpxMC1wZlhrVXRQRW9tUQ?oc=5",
@@ -838,17 +849,6 @@
       "verification": "A validar"
     },
     {
-      "id": "3242d629dcbff1",
-      "title": "Con Milei en Zárate, Toyota puso en marcha la producción de la nueva Hilux y reforzó su apuesta exportadora",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQzhtOEpIbjBGYVk2SEcwbF95RlVuU1ZXVVdGSVVFWGFMNjJ0bVV1Q0hvZTdLWkxrWXRTM0M3M0loR0cwNElpU2lIQ09GREdQaVloTFNfQ3hRTzVQXzBRalI5QTllamxiZlR6bWp6NnFFTFFPV0psNTdXTTZMbk9lSWQ2V3daZ2dTX0RKTTFCWkViVW5ucjB5b2kzMDVJSVZPYkFzR1ZIcG5yT1RRT05wTmw0Ykx1N1lscUJEUXI1NExGQTByeHZVUG1wSHF0VnF3ZEpkRlRCa25HczVrYk5ZUWJRZWZBUdIBgAJBVV95cUxOT29mdkdLYkdRMWhwQmxMcV9VQXF4RDdURUVfNmRvNElFa3Z6SHF0b09pZ3lrS2NLUnBLZ1lSaE1odVd0Smp6NFNrZmVnWXlrNTNzdUxSUmVwSUo2aWFmazQ0MllPQ2hIdzZRbHdQNWdLZkxZWFRndUkwNkl4bnJuMWtfRndUd2lmYWdzUUZidEFTLXJHdEp3NWUxUXpxMW5KcnZxVVRaTnMwWFgwWTRCcE5fZVJZT3VFZll4THJmTW9pOEwzWFN3R0hyVGRFanZOa3lIMEp2cmNQWnRNM29IQkZrdC1TMjVic1pQZllTcXk0NUZFdUNBM3Jlb2FBRjZw?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
-      "publisher": "Infobae",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Con Milei en Zárate, Toyota puso en marcha la producción de la nueva Hilux y reforzó su apuesta exportadora &nbsp;&nbsp; Infobae",
-      "verification": "A validar"
-    },
-    {
       "id": "763d3c08c4ca7e",
       "title": "Valeo investit 160 millions de dinars en Tunisie et crée 180 emplois à Ben Arous",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaEF4aEdiSHA0cEpKNW54ZEM4Mmdia2VvYmsxQ3JCekZmREktT0RhcXJSS2ZONjBGZ2ZzVTFDcEZuaHVGSlQ5eTlFZVlkeW5TRTRTcVBjWWlKVFlxeTZUQW4wbjl6Zkl4X1VSNEtTVXZPSlRMZnBZcjRRUnRJN1NQUE5BdjZkMEUtTHJyY0FSTW9ZN0lFbGQ2R0MtMG5hMUNldG5BR1lNZXZub3N0elhXRlkyd1VVR0cySWx6bFVCME5sYmRsMnlFSWhtSQ?oc=5",
@@ -857,39 +857,6 @@
       "country": "Tunísia",
       "sector": "Indústria geral",
       "summary": "Valeo investit 160 millions de dinars en Tunisie et crée 180 emplois à Ben Arous &nbsp;&nbsp; webdo",
-      "verification": "A validar"
-    },
-    {
-      "id": "3cbe7635459add",
-      "title": "Presidenta Keiko Fujimori: nueva planta industrial “pone un sello de confianza” al Perú",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUp2RUVsMlVFTWVRNE9aVVFLNkh3THdxSzBXN2g2T0lTVV9VWnRjaGxNdGJiUDdOSl83SzZDbXBZaGExWV9WUnBVZzBDU2NCekFnOHQtZzd3N1dEOEJraTZySlFmNHBDYnhHSERuWmxURnlGQUhHb1A3bEhSTkEwRXdCRHRrNDdBbHEwdlNLdmFjc1pBU1RkTENha0xWSFdDSl9xOWR0ODRFcUdCMDFqbUlkTzU2WUx0bENBSmtDWDQ?oc=5",
-      "published": "2026-12-02T21:08:56+00:00",
-      "publisher": "tvperu.gob.pe",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Presidenta Keiko Fujimori: nueva planta industrial “pone un sello de confianza” al Perú &nbsp;&nbsp; tvperu.gob.pe",
-      "verification": "A validar"
-    },
-    {
-      "id": "25f4f344b26f43",
-      "title": "Presidenta Keiko Fujimori inauguró nueva planta industrial de placas de yeso Gyplac de la Fábrica Peruana Eternit",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVXNMVmtXM3ZvQzF4Sk8zMzdnNG43eHZTcVg3YlU0VzhFMU5PdnNtR3FzTENEaVM3X1Z3dzFEVm0tQWhSQ1k4RFRaRlg2VE8yU29EM0laQm5TQ0xwdnlLQkxmZ1NxYXJiTm9CNTVQUTNEa1BwZlBKNW45VnJ5YUtFWEdTYkpZMklQTzIxZ2xGZXRnRXpTb1dCR3BESkdwYTNOclRUT3FiZ0VEVm8xR2NLMUJLX1NZNkNlVnJaWW9ENWo1RnJNbm5lS05CRlB0THltaHktNUR6ODk2UlJDemJvajFpNA?oc=5",
-      "published": "2026-12-02T19:40:17+00:00",
-      "publisher": "Agencia Andina",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Presidenta Keiko Fujimori inauguró nueva planta industrial de placas de yeso Gyplac de la Fábrica Peruana Eternit &nbsp;&nbsp; Agencia Andina",
-      "verification": "A validar"
-    },
-    {
-      "id": "d54d7db8f92a07",
-      "title": "Ford vai encerrar produção automóvel na Alemanha em 2028",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORDZOS3JaLTFnVmJ1Y0daS1VWZEw0S2QwSnJNbndGeUhkeGw5TFhWZ0pwSE81NUF2NFI3YjZUZWk5SU1aNTdGVHBtQUJVRThQbkpDT1g1dk9XX3lWak1WM1VNbDQtdV96OUZTZm5WWFN6WEVocnFkdjhkMGxPSUZEWHVudDRLYkFaRENxNmJsSVpqc2s?oc=5",
-      "published": "2026-12-02T08:00:00+00:00",
-      "publisher": "Revista Turbo",
-      "country": "Por confirmar",
-      "sector": "Automóvel",
-      "summary": "Ford vai encerrar produção automóvel na Alemanha em 2028 &nbsp;&nbsp; Revista Turbo",
       "verification": "A validar"
     },
     {
@@ -912,17 +879,6 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "BYD tendrá una nueva planta para producir vehículos &nbsp;&nbsp; Transporte Mundial",
-      "verification": "A validar"
-    },
-    {
-      "id": "f6bdaef5f6ad1f",
-      "title": "Presidenta Keiko Fujimori inaugura nueva planta industrial que fomentará el empleo formal",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUmt1ZndNWVBzdE5IalVhQTZyQ0QzVXFVeHpOT0tERmZXdHpiNWRDRHlGTHFnR1puTnA2dHY2blZSSGtrYkk1NWhzYWhwQ2VHcXlmRDc2UGZKaE14cnhUZlVxaTJIQXRmZTliclprZ2JjTTQ0U1psU3JNU1lOMzBGcUhqb1Z2eW1lZDRMaWpXQkVIVXFmT2lwZl9NWXdzWS1DVnY1SjEyNnBBZVQzbVJYdS1HRmZGNHpvLXZNM0dqUlI2SG8?oc=5",
-      "published": "2026-12-02T08:00:00+00:00",
-      "publisher": "El Peruano",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Presidenta Keiko Fujimori inaugura nueva planta industrial que fomentará el empleo formal &nbsp;&nbsp; El Peruano",
       "verification": "A validar"
     },
     {
@@ -970,17 +926,6 @@
       "verification": "A validar"
     },
     {
-      "id": "358b12dbb6632e",
-      "title": "César Araújo defende nova ambição industrial para Portugal",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3lVUko3WGs1ekVRUW5FX3dYa3owdExyTnFHWjZ5NkEtSlIyZzVlTDVteTVaQk1HVVlaYnhueWlVWGlmZVgwT2RubGVFWTdMaDkxUDRmaUVmUmNiUkZSdFUxaExyZmRFaVBvZ0tRU1h3WnpjTlQ2RGxZbjdMSTJndjhSaEJlc21sOWgxOHhaSjllVWQ1RUxJMA?oc=5",
-      "published": "2026-11-29T10:47:20+00:00",
-      "publisher": "Rádio Vizela",
-      "country": "Portugal",
-      "sector": "Indústria geral",
-      "summary": "César Araújo defende nova ambição industrial para Portugal &nbsp;&nbsp; Rádio Vizela",
-      "verification": "A validar"
-    },
-    {
       "id": "e3095c49bee325",
       "title": "Nada está perdido para a indústria automóvel europeia",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNjRNQ0JQR2ZKWVlNQlg3S1N3U2ZPcWtJNnhJQlZGcWZJSGZiS2t5eElKeW05QUpwaGdWbUM3Q3Z4WDl2U0syRXdncGh5ZUc0dzBEWXZLUkpsa3BFbXg4SzlBdmNSSFR5SjZ4cXZrRUROclllNENEZEFteHRBU1k4SHAtWTNkdm9MS0E4QUNfNnZpV0xSRVkybXdLaUdOX3VIX3c?oc=5",
@@ -1000,6 +945,17 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "A fábrica não é a política industrial &nbsp;&nbsp; Observador",
+      "verification": "A validar"
+    },
+    {
+      "id": "358b12dbb6632e",
+      "title": "César Araújo defende nova ambição industrial para Portugal",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3lVUko3WGs1ekVRUW5FX3dYa3owdExyTnFHWjZ5NkEtSlIyZzVlTDVteTVaQk1HVVlaYnhueWlVWGlmZVgwT2RubGVFWTdMaDkxUDRmaUVmUmNiUkZSdFUxaExyZmRFaVBvZ0tRU1h3WnpjTlQ2RGxZbjdMSTJndjhSaEJlc21sOWgxOHhaSjllVWQ1RUxJMA?oc=5",
+      "published": "2026-11-29T08:00:00+00:00",
+      "publisher": "Rádio Vizela",
+      "country": "Portugal",
+      "sector": "Indústria geral",
+      "summary": "César Araújo defende nova ambição industrial para Portugal &nbsp;&nbsp; Rádio Vizela",
       "verification": "A validar"
     },
     {
@@ -1146,28 +1102,6 @@
       "verification": "A validar"
     },
     {
-      "id": "b8a9620e546e76",
-      "title": "Stellantis inauguró su planta de motores en Córdoba con una capacidad de 40.000 unidades anuales",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcVBfM2FnandlUXJVZGxscDdSa3lDdGlYUTN0ZHBkejJrUFdwWWl4WnVvQ2hHcll2ekF4a0lndkdOY3FQTUIyaHVYS2NvazVHdmFFbTl4QUlzeTIyOU5kTENjbEc4Umw4eTR1M0FxcHR4VkNBc2g2NDAzbFRJbk9IVUw3c0czRS1IYzNvLVlPcENZNVpZa0ZRZUtLWWdPVGRjUVY3ZThoODEwRlJ3R2U2SDBmWXZmZ0JpMHN2MUdMTmFnZ3YwNVBqS0sxNWd2VjNBamZj?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "publisher": "Página|12",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Stellantis inauguró su planta de motores en Córdoba con una capacidad de 40.000 unidades anuales &nbsp;&nbsp; Página|12",
-      "verification": "A validar"
-    },
-    {
-      "id": "969a1a75a98b7d",
-      "title": "Stellantis vuelve a fabricar motores en Córdoba con una inversión de US$ 385 millones y más de 400 puestos de trabajo",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQ0JESzJubkFZV0NSaGtCVmVTU2RMNGVBeGh3WWpaQ1djR2Z4VXRsRFpheFFRVTRBdzM2bXcyaHlpbkdKN05kVjN6N2psNXItdGIxbWVQb1U1aUN3azhlUTdHbWJkQWMwS3k1Tm5lRS1LUjdsS05mR2pPRmJaMGZjWlFXZnExXzd3WExINmtib1hSdW9McXVoVHR4dDBCM2l3S3BXMlhXWGpHQzBUMjVyRUpfRHBpaXE0SXpxVlJkMHMwM2NPNkk5UEh1OWRlQURwT3RubVNPdEVYQmxWa2RMTUwzVHdWMG1JUmY0QzNMVHFndw?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "publisher": "Perfil",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Stellantis vuelve a fabricar motores en Córdoba con una inversión de US$ 385 millones y más de 400 puestos de trabajo &nbsp;&nbsp; Perfil",
-      "verification": "A validar"
-    },
-    {
       "id": "2e47ce69d69d0d",
       "title": "Congresso da Indústria de Moldes reúne ministros e leva propostas do setor ao Governo",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUxjVlZFZTdkWUtkWlhpR19pUno5UXpjT1FBeEkwamUzd3hNaXMya1dZOXFRdkZHVzB6bUgyQ0JnUk94X2w2OGtrbzRuY3o3bkZpSlRvQklhUXR0ZHljcTR0Ri1mdDh2RENQdmxUbmQwaGczdWpXTW1YTDdycG9CZnJsZGFXNDdwc1ktMi0zWkVJT3AydTBvd0hXWTFPaDVuLWlEUTA2ejZuYW9EUUgydDRsZDVSbXRL?oc=5",
@@ -1209,17 +1143,6 @@
       "country": "Espanha",
       "sector": "Indústria geral",
       "summary": "La fábrica que marcó la historia industrial del Picarral y que dará paso a 850 viviendas en Zaragoza &nbsp;&nbsp; El Periódico de Aragón",
-      "verification": "A validar"
-    },
-    {
-      "id": "a13eb6df2aefeb",
-      "title": "Stellantis vuelve a fabricar motores en Córdoba y exportará más del 70% de la producción",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVm94TW5CTTFKN005TUMzZ1psemxfdk1jYWNSMklKVkk1SDJQajlneVd6UzJDYWlwa0R1dTlUY2Rma0Q1bjQxX0FIWGd5MGxEbnlRUUJsMFcxMkRHYV9VR2VrRFB0bzUxLWIzNmVPRjRkQ3pOT21NRWZaaURPRktGUUEzMDBvZUkzdHQwT01LQW5xZTd1dzFJRUxmYkhPMl9YaWRCX0NrMXY2Vkd4dzVadA?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
-      "publisher": "Gobierno de Córdoba",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Stellantis vuelve a fabricar motores en Córdoba y exportará más del 70% de la producción &nbsp;&nbsp; Gobierno de Córdoba",
       "verification": "A validar"
     },
     {
@@ -1289,9 +1212,9 @@
       "verification": "A validar"
     },
     {
-      "id": "e85638ea06ce5e",
+      "id": "3eb89b0f04ca3c",
       "title": "AICEP acompanha investimento de mil milhões em Estarreja",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN1pmMGlHdUJPN3ZLNjZ3MmwxMFc2TW80THA1dTVaMTV6cVZIRGlKOGJQNlVBYjJtWFRvcktOcFplUmRyZHBjemQ2ODBmdHNpTUwwTFVzS1dPZldGem9YVEwyYUMyQ2pFeXZ0SllnWFVNTXgwa2pYMnNMdmkzd1BRQjBTOXVrS3ozYWMzT3hQX21pdmxZajg5MkhfbE0wNE5abFpjWEJHc1dFQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMmZPOFFQYk5EQ0FPSjlhSHBYQ0ZoMi1vR1M4d2QxbjBIRENyXzhZdzlIck1JXzZMUi00MDk1TGVnbkZ3eXR6Zl93VXpBbUMtNmdELTEyeklZMi1kRXNfVEtSeFNvcThZTUxKbi1vcTQzTXp5MUJLTzVNeUVVcm5BTGdGb0JLZmEzdEFDWWdZVEF1aThuT2J1d0NoaHZwYi1yUXZMSHNNRDFEbnFRQlFMWUtUZw?oc=5",
       "published": "2026-11-24T08:00:00+00:00",
       "publisher": "AICEP",
       "country": "Por confirmar",
@@ -1399,17 +1322,6 @@
       "verification": "A validar"
     },
     {
-      "id": "fa15396e9b1fc9",
-      "title": "Industrie : les investissements devraient augmenter de 17 % en 2027",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN3VhcGswV20xaW9iZ3JzbWJVTWVaUkRxTkNRWEM5cEFObmVkQ1VzTzNuemxMSEIwSnJISkxiSlVfaUcwUlREWk5sWHY2Z1RTajU1XzBULUdzSE9hN1FwanY2YzlXRXdaTjhCMW5fYk9sQm1RNHU4LTdYamlWaXpQQmo0QlhVY2Q2bWw2cW5CQXJTQndkTWE2c3hoa0lvS1Vv?oc=5",
-      "published": "2026-11-23T08:00:00+00:00",
-      "publisher": "La Presse de Tunisie",
-      "country": "Tunísia",
-      "sector": "Indústria geral",
-      "summary": "Industrie : les investissements devraient augmenter de 17 % en 2027 &nbsp;&nbsp; La Presse de Tunisie",
-      "verification": "A validar"
-    },
-    {
       "id": "8faeac56267969",
       "title": "L’industrie, 90% des exportations... ?",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMWdkSHd0Sjh4VExTTEVKbFFqME1qTl9fYnFVSUV5UUhzcXlYLVRfNFpaZmtFU1hiMU1oTW5ibGRxenFSUXBWQ3VxVVkzSFVEanYwYU9ncGJ6SEtqbThtQWdJLVJUdnlkN3JCTndCNE5rSGZqd3VVRy1lWE9Jay1sQWkxWEUzTzM3UFlTamswOA?oc=5",
@@ -1462,17 +1374,6 @@
       "country": "Por confirmar",
       "sector": "Moldes e ferramentas",
       "summary": "Congresso da Indústria de Moldes debate como competir num mundo em mudança &nbsp;&nbsp; ECO",
-      "verification": "A validar"
-    },
-    {
-      "id": "6f254da2c9cf35",
-      "title": "Una empresa de Japón quiere convertir a este país de América Latina en un nuevo polo industrial: invertirá aproximadamente US$55 millones en una megafábrica",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNS1RHd3B6NjhqbnYzREwwaGNsQllWRVhDTERuZDk5R3dTTWlTS3ZiS0owVnRWdUFrblIwdzFKenk4ODZoa0hreTkxd2xGb1JCQ3VuS3ZCbkxPak04SDVQSmhlaTNHbU1rMXBXOVEtMlZra3Q4b3ZuTDFKak1aVEFRVFJwVjJzalZhWWlpVHBLbENiSlJtNTE5MkthS2Z4NUROaGJodFBfZlg4QTRQQjJNOTkzaFpQUHhSVXNYSXV6enE2OHVYeHRaWFhTVm9qbDZ5TWYtTnFsZEQ4azZVNkpIem43QllLZVZHTnFCX1N4LUQ2MTRqQ0N3UHNjdmpNUThIU3liSGx6RlBwNkJhOEdROFpSTmRfZ21HUTNpNGxCR3F0Z9IBvAJBVV95cUxPM3JrTUJXanhUdFp2czdrQk9YVjgzOG9FVm5QVmkyNUdQWjlUQ3FTcWpKeGMtaTY4XzljVEJBeWRHLU9MX19kSUVkT21WZThGSWhYQi16OVJMaUdndjVLTmEtZUpSVzBWalVwbWtVS2RqT1ZTUDFVQmt2aFVpTndUVlpJckdUWEFGLUtMaHhHTWtiZC1xa1dwenJRNHdqTlM5WEQ5NnpheFlUTnZ0eDNrWU92bGxnZUQ4dkVXOURFZ0ZBRWk2eTduc1RaZ2dIczZPeklNUE90WGNXSzdudnU3UTJoYTd2dnhTbktmWTM2bkdNcVdfZUVtY2FPcTcyUktLOGhfUjNOemdBT3hqZzB4OGc4ZFUzUHVPc0RGWmtGaHd2NERnajh3WkE4Ni1RZy15elNDb3F5bjB4OURO?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "publisher": "El Cronista",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Una empresa de Japón quiere convertir a este país de América Latina en un nuevo polo industrial: invertirá aproximadamente US$55 millones en una megafábrica &nbsp;&nbsp; El Cronista",
       "verification": "A validar"
     },
     {
@@ -1597,17 +1498,6 @@
       "verification": "A validar"
     },
     {
-      "id": "d6106aa9ab4ea3",
-      "title": "Toyota confirmó cuánto invertirá para fabricar su pickup híbrida: la medida del Gobierno que permitió que el proyecto se concrete",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdUNkZ2RNLUJOa2pYQmRtNl9iR2M2S1ljY3RaSmc0ZnNJTXN1dFRxczczOV9COUQ3REQyVXd2dGl3WHNkR2dMWWNCQ1FrOWtnS0xMTXgwYzJya2psRVVKSDRJU3lnOHNaSDNOUTdkWHJIcGY1TmhzVTRKZGxzdFI4NDBJX2lLeWh4OE0yYW9TOG8tYWtybGxsUnVKamItalhHa09UdUpzSmNvZ2RVZ05uZWwzOXppc0ZCM21heFREanNLUjNfWWduaU1zVmh3cmJwRHVuVG5ieDl0eU4wdWY1RDZpdjR3WW56X3ROYUdtSDEwUlJXM2I2RGw0Ri04NDUxV0Rn0gGeAkFVX3lxTE1Lb1dSNTJac3FYbU4yTmo3TjhuUVpWUzRycm9JcjYyQ2t5SUU2ZEJJS1pteWx3c1BEbF9SQWJ0dHVGSS1uSzdTWjB2bjdSUWZsdGNGVTlLU3M4Q1FtNFVCUUhCcHhSbU1oZkc0SGI5S0tycExfVFFaWVdjeTJGSDZhdlJTWWRidkVyS0hhZjNiVzhXN0RGbm05MUhMT3pHZVk2cnIxYVlqcm1FZkY2b0w1OHdBZE1BN08tT3BfY2RlaTVndEJDNWNLQkFiVEdlZGY0a3p2ZktOc1E4WW9wYlI1cEVuQm9uUHNyckpOMGVPekpVMHRZT0VsRVdHaENIWFBmRW8tYWlwVWFCTzFVclAtZEpiMzJfTXR3U2NVUXc?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "publisher": "Infobae",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Toyota confirmó cuánto invertirá para fabricar su pickup híbrida: la medida del Gobierno que permitió que el proyecto se concrete &nbsp;&nbsp; Infobae",
-      "verification": "A validar"
-    },
-    {
       "id": "3935ef62a02dc8",
       "title": "Canadá admite recorrer a fabricantes chineses se negociações com EUA não protegerem setor automóvel",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSzZqR21LOS1yUndvblBrZ3BwYnpkUDdHNkthX1hDMmhnZEc0dWt4Yi1hN1N5V190T29zOVlucndtVXBQSE5XZ0JKSTAwOElVWXUxTjY5Wkd3VDhRLTJLRWstQ01OdHhzWVk4SEdLQk4weDMzQU9uZk9MUmpvTS1XSUpTRmt6dEFnZElBQWZlTmtSaERKMVBodWoxXzJRVWZMNlBSUHhuNms2b0dndW9QRUVn?oc=5",
@@ -1696,17 +1586,6 @@
       "verification": "A validar"
     },
     {
-      "id": "29ffd385d5e11a",
-      "title": "Una antigua fábrica textil de Uruguay se transformará en una planta de camiones chinos: ensamblarán dos vehículos por día para Argentina y Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPVHNsRDRJUmN2dF9BVGx2MHB5RXpsbVFQenE1QUpjanF2V2xONG5wWWJDV3Qzbi1SdlhnWWU3NldoTTdKTTlDVjFZX1Jpa3I1Q3BNMjJNY2NKRFJiVEM3Tm4ySTlDOFdCc3NGY18wLVMzZjV4QkJuS1hrTk11eWc2cVYtM1dUUDZld0liWjA4UDVFT29jakRnSlV6VU9vUjZSSldKZWNLbUc2dC1oT2RIWm5CdEVXaFJOYzVfR1Z0YUVLM3Q0Zm1QbHlDSFFiZmc4RXZfMjdXRUJkakhYaFhxX3VheUZZallGVjZ3TWp0dUNfUnR1LXVhNnZTcGVkcEh4cXFEOU9VdHNITUhnNWxTRFVKcEhDTG5tal9uTVdra2pOUQ?oc=5",
-      "published": "2026-11-15T08:00:00+00:00",
-      "publisher": "Canal26",
-      "country": "Internacional",
-      "sector": "Indústria geral",
-      "summary": "Una antigua fábrica textil de Uruguay se transformará en una planta de camiones chinos: ensamblarán dos vehículos por día para Argentina y Brasil &nbsp;&nbsp; Canal26",
-      "verification": "A validar"
-    },
-    {
       "id": "632954d814cc1a",
       "title": "Canadá põe indústria automóvel à frente de acordo com os EUA",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdVBQY2xNd2xxRTUwYmVabEZSc1VFODhBYjViZ1FjYlVlY2toWTFoVHlXVU5BaHpyck5uMmlIQUxpc2laclFNeGVpRTloakFkc1ZlaHkySTFxWmV2T21UbnVUbVF1TXdrbkZtWGh5Z2hoVlNzWnVMbzVndEFNbzJhYUtDcEpRWHA4bGV5bE9zSURiZ2VIMVBV?oc=5",
@@ -1726,6 +1605,17 @@
       "country": "Por confirmar",
       "sector": "Automóvel",
       "summary": "Canadá \"não aceitará\" acordo com os EUA que prejudique a indústria automóvel &nbsp;&nbsp; Jornal Económico",
+      "verification": "A validar"
+    },
+    {
+      "id": "b8b881e2c44c2d",
+      "title": "Nuevo paso para la ampliación de la fábrica de BSH de Montañana: el Ayuntamiento de Zaragoza aprobará la recalificación el lunes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWRtcVAza0Znb0JfZ0lKN1RKbDJzN2ZVNUl0ZUV0Q28tdkJuQ0h4Mld5Q01fUHRmOUdqeTVVckY3N2VQeTh3MVQ0YXRIYXZnNUhyQUZPeFItNElKY1ExNEJnTlpnSFU0OV9QWHpFdjJ5cFFTZ2ZoSW1TcUFNaE55d3N1UlNsM2kwOXBQUk9OM0NiRzY2RDZLb2t2Z2I0YXBjVDVWdndESUVIRXB6bXFYRnQxa9IBuAFBVV95cUxOX2NLOTNTd0VzNG01TUVteFlYQUJYeWdRTUlSaFFmTGxTM2VKMG83YjRRX09QTmU3UVBPMDNFRlJHcV9HMHc2MlJtc2pncTZsYnREU2RJU1BBZ0tZX3JwenEtUmV0eDVndUZYUjN0Q0Q2dW9zaXo4NHZLbGpyMlV6d0YwN19hc1owVlRXRnZyaHc0UF9EbnAtUVVKSUhSWFlVMVZaRkhQelI4dWd0UWFzUzNFU2RjZy1Y?oc=5",
+      "published": "2026-11-13T08:00:00+00:00",
+      "publisher": "El Periódico de Aragón",
+      "country": "Espanha",
+      "sector": "Indústria geral",
+      "summary": "Nuevo paso para la ampliación de la fábrica de BSH de Montañana: el Ayuntamiento de Zaragoza aprobará la recalificación el lunes &nbsp;&nbsp; El Periódico de Aragón",
       "verification": "A validar"
     },
     {
@@ -1803,39 +1693,6 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "De fabricar combustibles a producir baterías: BYD estudia una inversión industrial en Portugal con posibles consecuencias para España &nbsp;&nbsp; Híbridos y Eléctricos",
-      "verification": "A validar"
-    },
-    {
-      "id": "8fe41eb60f7139",
-      "title": "Cierre de una histórica fábrica de maquinaria industrial fundada en 1940: la medida podría dejar a 43 trabajadores sin empleo",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPd1VrR2h3QlY4bTdEeHZNcjNkSXJsbE1nRG1kTDBWS3RrdndtV2Z1RFNHNXNaSnYxQ2UxNDVzdFpicTdhVC1STnZxdjZ4MWFZSFFpbUNKQ3Axb0o3RlphR2JEZkRZck03S1BPcG5sSVFQT1ROZHhqSzh0bUEtNXNHS3BVUTZselFHSGVaMWE2dVFLR2VDWFZaMXVHS3J4YVZJbHVKNHZEbXlsYTBjendZTmlFMU5feXp3NndGZlh2dWdsTTdVVUxfenpNc1h6Qy1QZGZrSmF2cnlUN1hWSkF1S1ZYN1dXU3BYLVpTbV9yYnkzcjZCanAteGdCTmdERlJWY1hYQzln0gGgAkFVX3lxTE4wczhlTndZRnNKOHNDZ2xaeEtrZkJDNXI3V1U2M0RpTVJWUk9tbDdjWWN4Tmt2NHNlUF9SLXJ0alppeGJGQjJCSElURDZkbVNzQjVZSWhvNWRHbjZuTXJyQkRoMWlBSmFUMEZ5ckF6MVFFVXFfeW9EMFVfcDJNTTNnMkZnZVM3VkpxZzlqRzY3LVZNZHNiOUlXMUlqQ3FnZFJTWVZNcW9vUzMzWEFpSGtYei1HZTllWTVCcWlpaTA3Si1RN0hjSHNGUjRUaXlRVjUyVGxQczdwSnpiUjhQV3F0S1V1UTdPNkk1bWJKQUNrXzdWOFdnRDBnakllZHgwLUtkejdZWlFxZ3BlTkMtYmctd3ZBYmItTDFDOEsyRUtxeQ?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
-      "publisher": "El Cronista",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Cierre de una histórica fábrica de maquinaria industrial fundada en 1940: la medida podría dejar a 43 trabajadores sin empleo &nbsp;&nbsp; El Cronista",
-      "verification": "A validar"
-    },
-    {
-      "id": "97eecc74af50f2",
-      "title": "WEG invertirá 250 millones de dólares en Hidalgo para fabricar equipos de energía e IA",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc3BQTmU1bHBoT3VXNnQ2Um1UYkYwY244VW5fcng4UFgxNVRoS1U5dEVFTEJfMElIb3JnTTYyaUV3Uy04cHRuMXdpcnV3TXdaVkRwMlR1ZjJRU2VQY1NUajc2X0ItTEhKSkNLOUhMTldyTmFhYkhkUWJfU0VuQVdfQm5ubjA0Ymxrb1Nnb25tUWYxdWdIUlVYMzNYcUtZZDFtLXV2NEhzQUNtWllvU29EVUJaNHJya1dBd1BZb0Rrd3FUTXBPdTRLUHl0WDhOT03SAdQBQVVfeXFMTmR3dGluclIwdXJNWUJoRVg5Mk9YVzd0QWREd0cxT3Fzdm9KSlBQTEVtVjVTSEludHZvMTVtQWtncDVORVhWZWVkYUZMUkVETG1qYTFMNWdXREtfazhNMG1fa2ZPY3VlZGdZYmpXWTFVN29mNFVRNVZGdkYwbUJsWDBPdVdQTzhTcWNjU1hXSDkwOVB5UXQ3UFpEU0Z1OF9Za3B3Qm9jQ2k5bVpJVDZqWk9iT2F1Z1NSbVl3aV9nTDFIVEw3NjBYMklKTGszbEtkNy1KSmo?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
-      "publisher": "El Economista",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "WEG invertirá 250 millones de dólares en Hidalgo para fabricar equipos de energía e IA &nbsp;&nbsp; El Economista",
-      "verification": "A validar"
-    },
-    {
-      "id": "329e1d508341ea",
-      "title": "WEG invertirá 250 millones de dólares en una nueva planta industrial en Hidalgo",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV1lQNXhOc0ZtbzhJZGx0dUFIRnRhWnRPQjNjTUhJVkRtZHJGNW94S0lwbjEzVEVNX2RnR3lPNmNOVXp0RkxNMnNnTnFlcXFiQzBxSGtEOXlnYmlKUGRRUlB4WTJId0w4WVJjbHBqN1dzaUlYRFg0dW4zLWQwMmJFNEM2RkNyZ0pzeGZ2cU1RU0ZySWpQQ2Y2YmZHQXhCWHpiTk8tU2V1aTJWZFFiS1A4MUZWcXVjZnc3QjRDWElabUxhSUl2?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
-      "publisher": "El Sol de México",
-      "country": "Internacional",
-      "sector": "Indústria geral",
-      "summary": "WEG invertirá 250 millones de dólares en una nueva planta industrial en Hidalgo &nbsp;&nbsp; El Sol de México",
       "verification": "A validar"
     },
     {
@@ -2015,17 +1872,6 @@
       "verification": "A validar"
     },
     {
-      "id": "b60b73f134fde7",
-      "title": "Governo confirma contactos para fábrica de carros chineses em Portugal",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3J4MEJON0RlSFJXQVl6ZDVXYWwwVU02YWdnV2IySkFnZU1mMmNKMzIwck5Lck5sU1FZNEEwdkExWEo0eUFRQnd1MjUzamRPcG04YjZKMWRoQ1h0bGVCWjIxRTZvZS15d01lNzNqdXY2cUl4UHZEU2h5OVVXQzRqcVlFM0hSN1BKcWwtNjlNSl9iWjNQY0wwd2Z2eTZkQllBYkpfTQ?oc=5",
-      "published": "2026-11-03T08:00:00+00:00",
-      "publisher": "Razão Automóvel",
-      "country": "Portugal",
-      "sector": "Automóvel",
-      "summary": "Governo confirma contactos para fábrica de carros chineses em Portugal &nbsp;&nbsp; Razão Automóvel",
-      "verification": "A validar"
-    },
-    {
       "id": "846a50cbda2b7d",
       "title": "Fabricante de componentes automóvel Schaffler corta 3.460 postos de trabalho na Europa",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLUc0cE5nV1Z3WXpkcDZvZUpSUkRCenVtTktJOWVYenk3am4zTUhnNWNGZmFkWTNzUG0tMXVYckV0VW96Mk0ya3BqUG5lTmV1UlZlM0FRTGFaV0FRUnFLejhCbUJQVTZySnJadWxWeC1kcFZFWU9PQ0tvT2NQNnEyeDJYZVI5UWtweGJJN3VWMWItRnhFY1VwZlNnaEV1VWJXQUNweWViM2NjaEpiemNicWV3QnRIWE1IVFJTbHRQZi0tZ0lVWG9yZk5LYTZTaVk?oc=5",
@@ -2034,6 +1880,17 @@
       "country": "Por confirmar",
       "sector": "Automóvel",
       "summary": "Fabricante de componentes automóvel Schaffler corta 3.460 postos de trabalho na Europa &nbsp;&nbsp; Expresso",
+      "verification": "A validar"
+    },
+    {
+      "id": "b60b73f134fde7",
+      "title": "Governo confirma contactos para fábrica de carros chineses em Portugal",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ3J4MEJON0RlSFJXQVl6ZDVXYWwwVU02YWdnV2IySkFnZU1mMmNKMzIwck5Lck5sU1FZNEEwdkExWEo0eUFRQnd1MjUzamRPcG04YjZKMWRoQ1h0bGVCWjIxRTZvZS15d01lNzNqdXY2cUl4UHZEU2h5OVVXQzRqcVlFM0hSN1BKcWwtNjlNSl9iWjNQY0wwd2Z2eTZkQllBYkpfTQ?oc=5",
+      "published": "2026-11-03T08:00:00+00:00",
+      "publisher": "Razão Automóvel",
+      "country": "Portugal",
+      "sector": "Automóvel",
+      "summary": "Governo confirma contactos para fábrica de carros chineses em Portugal &nbsp;&nbsp; Razão Automóvel",
       "verification": "A validar"
     },
     {
@@ -2246,6 +2103,17 @@
       "verification": "A validar"
     },
     {
+      "id": "6d2cfc7e4b734f",
+      "title": "Explicador. França e Alemanha chegaram a acordo para salvar a indústria automóvel. Porque pode não ser suficiente?",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMm9mT0xZQTEzUTVUZjVVVWFJU3cwcVdWS2RDSW9aS3hpZHFOOWZ2NElfeXFTSlVxSlYzX0dCa2ZlZ24tOGtqWnVoZHhaanlRZllWcTVyMUhpTDRoUmpHdk5MWWxnMTNjR1VIakdkbTVIMUZxMmVMRHZUeVRzMEx0cXRHQVlxVWZPWmJJcmNtc29TS0ZXSHp6dkcwenNPelZlY3ROMDVmemczOUNkY0w2VUxXb2NRRTNfTTdSS2pxZzZzVkZDSG5PMkVyLUVMWVB0ZDM5clVWZkd2OGhpR0syR3gxSC1oaTloVEREMURhX1g?oc=5",
+      "published": "2026-10-27T07:00:00+00:00",
+      "publisher": "SAPO",
+      "country": "França",
+      "sector": "Automóvel",
+      "summary": "Explicador. França e Alemanha chegaram a acordo para salvar a indústria automóvel. Porque pode não ser suficiente? &nbsp;&nbsp; SAPO",
+      "verification": "A validar"
+    },
+    {
       "id": "154245a1062ef0",
       "title": "La nueva fábrica de Indra en Langreo: iniciará la actividad en 2027 y creará 100 empleos en tres años",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRXFtQ3d2bERFaFJSaUdWTm9EMVpITnM4RE9LWFFUeF8xQUFFbExhbU9TdElrdmRORS1pWHFabHFwaWo4c2hzNHdWOFhRdjZzblZqNmhxMFNzWjd0Q1RWdk9zb09aSHBydWdwbU1IZTFzWXBKRXlCNk9Hc0pfcHQ5N0dqejdMWGIyOFNkVzhPSklfSE5VTW13SFR3NWtYeUwwc25CckdNMUhUMk5OeFdjeG9fZklGeG9MWTNYbmdWcnJoVG0xajQ0TEFPbTJ0STlEVi0tU1NGM19mblhhTXcwOE5MTTFuTDYwSkg3VWtJb2E5ajFuUzBTTjdB0gGWAkFVX3lxTE1OUUlXS3JnQWJtVlJmQWxmQlF2Q0NFMUtKLTdjX1ZPRVc4eWxLRUhFZWJwM0dobXB6aHM1Y2ZYVUh2SG04WE0wdmJ0Y2lEUkNjVXFCanZpM0FiSWdBUVhWby14bnZDbEZvb2NCSGpnUFMzMEZqSUxoMFZITWQ4YUFFRmk1WkNha0xFM1FSWmFVWUMxZXFPWXBuLTNnR29ReUE5S3B6bGxwdDNaelVVTnJoX2RxbjB5SldwZXhrMVp2WE9pYm5acV9OeDZyN2hHOGFERkZmbEhVRXRmU3V6NVZfbTZicldNRVZ5U3NjQ2F4U1B0eE1oMzN4OUtoVnlxMzlUVmpQT0F5X3RsSUtxZ185Wml6T2lB?oc=5",
@@ -2265,17 +2133,6 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "Cecotec construirá en Almussafes su planta de construcción industrializada para 6.000 casas al año &nbsp;&nbsp; Levante-EMV",
-      "verification": "A validar"
-    },
-    {
-      "id": "b7eee152ca5746",
-      "title": "CEX Capital impulsa con 2 millones la nueva fábrica de filmes especiales de Everbio en Badajoz",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaVp6LUxCcHFMMVdvbG5BRVBUbGtMMW5oVDRadktJdDlvTWJRZ0QtZzVoXzg4Q3habjh1d2R3WThIeEEtRVpVQWdiUWdDS0dhMkYwRTF1N2JHdC1Ob29XOXYwMXlVQWtDRmM5ejh4U0tnUWRvWkpIOGdrYjlwRWVYeUh2eDZMeXB1bmJDbGZ5WHBqeGdwcWVpOEJuZk1TVVVPNFJ5b0huSDJRT2hMYm8zUnoySGtuWlMzNmxSblZ2ZmQ5V09LVmVCdEE2algzbkt2TDhPSnpiUk9Sd2RyX0U3cngzaElBZFVXN2NFSHRCOFd4UQ?oc=5",
-      "published": "2026-10-27T07:00:00+00:00",
-      "publisher": "El Economista",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "CEX Capital impulsa con 2 millones la nueva fábrica de filmes especiales de Everbio en Badajoz &nbsp;&nbsp; El Economista",
       "verification": "A validar"
     },
     {
@@ -2353,28 +2210,6 @@
       "country": "Internacional",
       "sector": "Automóvel",
       "summary": "Esta cidade nasceu por causa de um automóvel. Hoje, a fábrica é um mundo à parte, com 75 quilómetros de estradas &nbsp;&nbsp; LUSA",
-      "verification": "A validar"
-    },
-    {
-      "id": "d98b7a5d815ff9",
-      "title": "TAFE invertirá US$ 140 millones en una nueva fábrica de tractores en India",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcVZoV2lEREt3ckEyNTJGb2lJalZvc0xmYXIyN1hueHgwUm53VHNTcFVLQ01GRHhFRTJMSUVSVlE0VlI1cXBWclZsNW41VTdzV2x6OFkyN2Via2pEak8ya0dwQTRtdEVMWVdOOWVldnk0QUZyMGt6TERkOXlqX251UmhVQldBYjIyc0RqWGJsVVhCbmJHRXZfNUpOR0ZHZ2pPYWdEb1RR?oc=5",
-      "published": "2026-10-25T07:00:00+00:00",
-      "publisher": "Maquinac",
-      "country": "Internacional",
-      "sector": "Indústria geral",
-      "summary": "TAFE invertirá US$ 140 millones en una nueva fábrica de tractores en India &nbsp;&nbsp; Maquinac",
-      "verification": "A validar"
-    },
-    {
-      "id": "d9771afdfbe4c9",
-      "title": "Europastry invierte 48 millones de euros en una nueva fábrica en Carregado.",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOXzFTVWtEQVNoX0FnNDIxclNOaXZ6bXlvUUR0dTYzaF9Cc0ZWZ2c0Sk9yRTFJaVJ1MTNOTnh4WUJUZnZ1aUI0WUdxc3l0WXZQSnhrMVBzUkFuV29hX0RUME9oRjlVZktuTlFmTW5Fc2tTUnhobm9KaVc4ZEMwX3kwRC1Ec0ttT2x6bkx1cWNvakNZYUJuZ0NTcUxrU0I4VUtNM2RwTFBNNHRjTTVJWlVj?oc=5",
-      "published": "2026-10-23T07:00:00+00:00",
-      "publisher": "Grande Consumo",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Europastry invierte 48 millones de euros en una nueva fábrica en Carregado. &nbsp;&nbsp; Grande Consumo",
       "verification": "A validar"
     },
     {
@@ -2477,6 +2312,17 @@
       "verification": "A validar"
     },
     {
+      "id": "763d90980372a4",
+      "title": "Réindustrialisation : la France prépare les usines de demain pendant que celles d’aujourd’hui ferment",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3azE5SExUaHVZUm1VWUhrcFprdEdzWVFmOVY3azdoT3NCTWZXalVlNUtRMEdGR25QNjNBLTY3VkdmdlBlQzQtbTEzTGp4RkFsVkc3Z1JBUGt2ZEZZWUdkMkxPOWl6Qm1yQ0Z2WUdQZTBhbDZUOHhHWXF3?oc=5",
+      "published": "2026-10-19T07:00:00+00:00",
+      "publisher": "UP Magazine",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Réindustrialisation : la France prépare les usines de demain pendant que celles d’aujourd’hui ferment &nbsp;&nbsp; UP Magazine",
+      "verification": "A validar"
+    },
+    {
       "id": "845be542cc5c99",
       "title": "Pujol invierte 12 M€ en una nueva fábrica para aumentar un 30% la producción",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXRWS0pqUUk3WnNWbGFUUXVnZFQzdm1pV1pnNldKMzhBRXhybFdKQWZCX0h3Zlg3ZUFXOXExX1FMR3A5WDFNUFF3eHZNQnhXM2xJa3NuM00wWjd5MmtNdHQyMUtEMF9odkpfWnNLV2daQml6clk0b3JaaFZ1QThYOXlmQ2RITFNRRXdNS2ZJWW5UX0FIeGxnTVhCdlNoZmtqRWU5ZkxxUkN6dl8zb1E?oc=5",
@@ -2554,17 +2400,6 @@
       "verification": "A validar"
     },
     {
-      "id": "9a9a7e9235d4d8",
-      "title": "Empresa vilacondense investe 7 milhões em nova unidade industrial",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFFKLW5ILUpEUkh6OFdhbzdOdWo3LVNWdnZPNDVjOWxOTmRqbGFISUdJbllBRnNfVWk0WlBlSE91aWFPUmwtNUdpNlZDZUZQZDQxVmlqaTk0eENtUzJRdC1va25TLVowSUpMWmxKLV9uaU5KaUZ5NWVnODdYbERMbl9jTXFZSWRHTE1xMHk1X016S2cxaEFqaFhoTkp3dEU?oc=5",
-      "published": "2026-10-16T07:00:00+00:00",
-      "publisher": "maissemanario.pt",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Empresa vilacondense investe 7 milhões em nova unidade industrial &nbsp;&nbsp; maissemanario.pt",
-      "verification": "A validar"
-    },
-    {
       "id": "cccbab7317658d",
       "title": "Una nueva fábrica creará 100 empleos en Álava con una inversión de 100 millones",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10MzA5SS1WQnIwZl9SVGptMUVLaGIwUExraElWU1VTcjBwYWFQNXV0bUszVXA5Z2pjZk9hQTlXVXZxRk50NExUcnlHM0FnMjh0YmNwUFh4eE1zaGw4SFVrZnNHU2l0UQ?oc=5",
@@ -2573,17 +2408,6 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "Una nueva fábrica creará 100 empleos en Álava con una inversión de 100 millones &nbsp;&nbsp; Gasteiz Hoy",
-      "verification": "A validar"
-    },
-    {
-      "id": "c28522ddbe9563",
-      "title": "MARS presentará su nuevo plan de inversión en la fábrica de Arévalo a finales de octubre",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdnFKUUFfM0hrTG1rdkNZVVdYbkNUeGJZOGxIcGxoMXRZTUNMRHpsWDNYOUFBVXdOSHJsU1E1bEFoeU1LdzVDR29TR3NiekY5RV9iUy1RZ0hvSC1RNGx1WTZsOW5YZi14UXo1UjVpM2dFQ0hPdGl0X1p1di1mOUNsUkw4Y2dmdVlJSkZLOGNwYUg5RHNWNXVaSzBILVhJVjVLNzgwcTRtMDRJalQ0TnlYUmhYUkJxcUJEX3gtaWxCSng4MGUyb3U2TDdJbklfcTZZVDZTeUwxTFBoOURteEdB0gHzAUFVX3lxTFBGNTNPaF9pYUstRC1WN25xRjNCX3ctRkJfME1vRWZ2YVhxc1R6ZkFVamNsQlFvQUJrUTZQcWtDcWJlaWxUWThBS2Vnc01ndFRzeklaVk1vMG55STRxS1RRZVdTajk3WDBOa21LaU9FNjRCa3ZORDdvYTY0THJBN1ZiYmhSanZaLWNRR1h1YjV0WkpCTXFrb2ZFb2VZdWpiQm1oY0NFOENWMlNkZHBiMUVZcDI3VG1keVMyZ1V6di1ucFVsZ1dxbHB4TU4zSWEzUFZacE9ITlFUb3A5YWxSRGNRSEV1aXBDbWlXeTQ4OEltbWpRUQ?oc=5",
-      "published": "2026-10-16T07:00:00+00:00",
-      "publisher": "Cadena SER",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "MARS presentará su nuevo plan de inversión en la fábrica de Arévalo a finales de octubre &nbsp;&nbsp; Cadena SER",
       "verification": "A validar"
     },
     {
@@ -2708,6 +2532,17 @@
       "verification": "A validar"
     },
     {
+      "id": "f45d681295969f",
+      "title": "Em Foco Suécia e Finlândia – O Setor da Metalomecânica",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2hvdmxJdGZpUGFBakY2WHBackt1eVg2UTI0TFB5SVlfR0VrN2dOcmdLN0kxRzVxMGdYR0tBNE9NY0NLRkN4N0tCSlNoZUx5YkRRdldLeThjTWlFdlc1SEFLQXVXX2lBMUJrSGN4TDEyQVNxZ2ZueGd2cHRLSmR2R2VQd1l2LXRIaUFTWEo1YnpCaUpBNWFUVg?oc=5",
+      "published": "2026-10-11T17:03:54+00:00",
+      "publisher": "AICEP",
+      "country": "Por confirmar",
+      "sector": "Metalomecânica",
+      "summary": "Em Foco Suécia e Finlândia – O Setor da Metalomecânica &nbsp;&nbsp; AICEP",
+      "verification": "A validar"
+    },
+    {
       "id": "6b5d3cff2da5d1",
       "title": "Nova fábrica em Lordelo vai criar 200 postos de trabalho",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb2RCTTRmNG0wa2ladzdITEszN1I4RVZzMDdvTlpLdjg3RE04Nk85QWd1dFRoTG1PWUFTanFuMG03aHA1TEgtSEk0T0trbVFCLXViM09FeVZkVlUxMlpEaEc5SE1fcFZyNzgyaEZTM2thaGphWmF4UW9LS1gwWHI1bWxDamVVWXNNOWpWaW44a3Y?oc=5",
@@ -2716,17 +2551,6 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "Nova fábrica em Lordelo vai criar 200 postos de trabalho &nbsp;&nbsp; Novum Canal",
-      "verification": "A validar"
-    },
-    {
-      "id": "3a49146880406a",
-      "title": "Indústria automóvel europeia saúda “avanço positivo” em negociações com China",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSXF4ZGlQVXYtNzd4eS1TcFpJd0c3V3p4Uy1NZHFRcldUSHEzRHYwV0NlUG9XbEFySEJ2bmJnME9FbjdCN00zT2c3ZXNLNkRINnJ5ZnNoV1dudEpPUDFkRHFKWktsZ3BZUlpUd2JNYlpwSzRHUUszVUsxTmlQS1NqVjFXdVJPRVdRV1BpQWUxWUo4alBLdWRaQ0tQblRubFJ4akoxOGM5Yzk4dThDdFFhcHh5NkFrTGow?oc=5",
-      "published": "2026-10-09T07:00:00+00:00",
-      "publisher": "Jornal Económico",
-      "country": "Internacional",
-      "sector": "Automóvel",
-      "summary": "Indústria automóvel europeia saúda “avanço positivo” em negociações com China &nbsp;&nbsp; Jornal Económico",
       "verification": "A validar"
     },
     {
@@ -2774,6 +2598,17 @@
       "verification": "A validar"
     },
     {
+      "id": "03a108ef4ad70d",
+      "title": "Pandora abre en Vietnam su mayor fábrica de joyería y eleva un 50% su capacidad productiva",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdG9BS3pHbWJ3Skl0OTJvQWRJRG1YNGEzM1Jvb0E3Um5QRTJoRFZKOUJ5MkU1b295VG1KQjE5alVFczktekY4aGc5M2ZhTDQwZkpwVHZkTVlBU0szeGF2NUdfT3ctakZlQTVPSktKeGx2aTN0YnpzaURtaERqRndhT0hOZjFUTkdva2hfenJuTTBWUXFvRk84cUJKMjVUSlNnVUhpRTJ0WnViWUllSkt5UUdVR1c?oc=5",
+      "published": "2026-10-02T07:00:00+00:00",
+      "publisher": "Grupo Duplex",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Pandora abre en Vietnam su mayor fábrica de joyería y eleva un 50% su capacidad productiva &nbsp;&nbsp; Grupo Duplex",
+      "verification": "A validar"
+    },
+    {
       "id": "32db0e6f06dc74",
       "title": "Fakuma 2026 : l’innovation au cœur de l’Europe de la plasturgie",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeGtMSnBJRkVFa0J3ZGxUeXU5bmQ5UWhQRF9JLWNHSEw3c1FtTlg3NWU5bHhLX0d5eEJRVks5cXgxaWUzSU1VQ1R2YkFGWXNzUk05T2R5NXV5QWozUzN6U0hXOG5mUmEwaHlhQmxyd0xzZWZVRTctdU9LMmIzRVBJVlpuSFA0WUJtbm1JUWxjZjFlU2xpQkNoQks0WlJsdHV0eXhwSk1oU3ZaYkVtSWEyTlhtcnBlcEZaWjZEUmU1TTZVTF9mZkx4QXBxbndSY1M3cG8wcXVIWjZuUQ?oc=5",
@@ -2815,17 +2650,6 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "Industrie : l'espagnol Vicky Foods investit 19 millions d'euros en Algérie pour doubler la capacité de son usine &nbsp;&nbsp; La Tribune",
-      "verification": "A validar"
-    },
-    {
-      "id": "edc5d3e2b283e6",
-      "title": "El Gobierno aprobó un nuevo RIGI por más de USD 1.300 millones para la fabricación de un vehículo eléctrico en el país",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS01MZDNPZnhWZUZ4SFlxZUNjNzF3cXdBd3RsaFZUQUR2OFFZVVFIMTRuQzhEalVuWldybHpmT0xXN2E2UGJfZVFGV2lYSUU4QkFjUU9pYnM1UE5teldWX1lfS2p4MTVnZEFjMmNEb2NTUDVqSmdra0lXeG9kMjVZbzZZWjJ6TlJWY0VDLVBsemNiczVEb2xwUXo4ekp5ZmFhbkVkOHpfTEx4VncwdDVlOUo1b3BtR0NEcG9takw4WlNaV3NROWVOeC10VWc0TFRlVDhwbnpDYzlHMU96QnFsanZPR3ZaTzkwek5RcVVRbU1FbXlP0gGPAkFVX3lxTE5nZ3QzRzN2LVc4aWVvUFp0VUJvYWdRNlV0Xy1YRXpHREFIdTQ2cVhqa3RGUldmOUk4R2Zqd2FnQlVrLUdrNC1fZDgzMDZabmRxNnFEZkRLZzZCazBseThvdTBmSHRiNXMxWmFHM3BDMVhLdWRRa0ZRYkFLaUx6QWtDSTA5dGxnSmp6UGFTMXVtcm9JcTJZczJfTmxKbTJRLXNvQ3NoZzZmQzAyeFQ0ZjVrRDVRRlFuTEF0Rl9nN2hYSkFzazdkT3QxVkZHSEkwd3RtZmJESzZ5c3JVZ1Z3TEFDbWo4dXVuMHZMYUhJOFFLdGxLZkRHQllORWJKLWktVE1kN3MyV0N4T2czTEl2N0k?oc=5",
-      "published": "2026-09-30T07:00:00+00:00",
-      "publisher": "Infobae",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "El Gobierno aprobó un nuevo RIGI por más de USD 1.300 millones para la fabricación de un vehículo eléctrico en el país &nbsp;&nbsp; Infobae",
       "verification": "A validar"
     },
     {
@@ -3126,6 +2950,17 @@
       "verification": "A validar"
     },
     {
+      "id": "6ee8298adb6987",
+      "title": "Purever investe €20 milhões em fábrica na Índia",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaUhWWVJuMjJqYmU2RGVqLVp5NkRmSXk5Nnh2UEF5QVUydVo1UmxMbk9ZdGZ6bXJSRXg1blozOVF3c0ZldF9tT2Z1UGloVkFEWTJPemhVV1RBTFpYdjZXMkNyMHJMNF9aR3UxbG1Ec3pLeUl5LWpJbUltOXBiTmtGZDAxbUhGMUdqWGZQNHhyWGtRakxLTTNGTDgyeHNQbmsteUJWYklSMXh6ZEZWcnJwWg?oc=5",
+      "published": "2026-09-15T07:00:00+00:00",
+      "publisher": "AICEP",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Purever investe €20 milhões em fábrica na Índia &nbsp;&nbsp; AICEP",
+      "verification": "A validar"
+    },
+    {
       "id": "afbb97e20ef643",
       "title": "APG maintient 2027 pour son usine de Tanger Tech",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxMV9LUFlzQnRMQzBBMW51aVVMYWlLS3VUQVpkdElvWXRIMXptZlFrYU1VdmZiRnJkckNwYXR2VEdmSWRZeVJpMkoxX2NMeERiVk12WHI1VmU2X28xbFBWeVRLSEZpcHlsbEc0MkhiaWtubkpoc2lKV0xXWQ?oc=5",
@@ -3134,17 +2969,6 @@
       "country": "Marrocos",
       "sector": "Indústria geral",
       "summary": "APG maintient 2027 pour son usine de Tanger Tech &nbsp;&nbsp; Industrie du Maroc",
-      "verification": "A validar"
-    },
-    {
-      "id": "f355c61a7f728f",
-      "title": "Radical installe une nouvelle base automobile à Tanger",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcEJ3X18wbzk3eTZ2bkU4anJrRGhpSVZGeVQyVlllbTFsbDhzWUxBaDU3QWk2eFJJYWpMRGkweHpnT1gxMGV2ZVpNd2ptVmFLR2U4OGRvRzVnTHhLNjA5VHJaVHYzQlNjUUJoNTZjWm5SeTBkOVNYOWF6ZVpWdC1WWkl4SQ?oc=5",
-      "published": "2026-09-15T07:00:00+00:00",
-      "publisher": "Industrie du Maroc",
-      "country": "Marrocos",
-      "sector": "Automóvel",
-      "summary": "Radical installe une nouvelle base automobile à Tanger &nbsp;&nbsp; Industrie du Maroc",
       "verification": "A validar"
     },
     {
@@ -3288,6 +3112,17 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "TAFE investit 140 millions de dollars dans une nouvelle usine de tracteurs en Inde &nbsp;&nbsp; Maquinac",
+      "verification": "A validar"
+    },
+    {
+      "id": "13ebd45bbbe14d",
+      "title": "Volkswagen acuerda vender su fábrica de Osnabrück y destinarla a producir material de defensa",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTzc4QTAzVnVOWTI3NXdPcWF2ODdrQW5HR0dEYlFxLUZwQllTMVI1ZVBxUFJlLVhkVnR5NS10dXpOa3pjUUNLaEptaW8zTldfZzA3OXV6VE55Y2dmbWR3c3Y5eXhIekRpMzgyalQ0TG5rUS1Pa0JFRi05WGlDZkhkbWJTYUF4OE1NT3EzcmFZQ21hX3BRMUNEWTFOTTduUDhaWWlicXFRTjNUZ3Jaem1iOWhLTmxwNW9uempld29UbGtUQmhNTUVZQXQ1YUI2N3h4MmRF0gHnAUFVX3lxTE80U0JYZ3JueS1SanFuRUxLZjVTNV9XRklFQnhaRTBGMjMyNUVfd2xheGxjZzBCR2toVzVFRllxNWQxV200WDkxbHI1b2hXamstcm9ueU9acHFoY29fckR1NjNpQXBNTnhFYTZWRXpqYUhHVWNCeW96TnlvbHpReHNPYWFjMV94c0o4RHNsN1V4THdPSHNhYzBvX2dlclZSV1ZwSjFBUmY5RjlBaG5XS0lvazNmYW4wN19DQ00wRDVabmNQQUM1cjNXcjF4SGlsN0R0R2RWTHgwS1lqRVNSUUsyaENnbkJvVQ?oc=5",
+      "published": "2026-09-07T07:00:00+00:00",
+      "publisher": "EL PAÍS",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Volkswagen acuerda vender su fábrica de Osnabrück y destinarla a producir material de defensa &nbsp;&nbsp; EL PAÍS",
       "verification": "A validar"
     },
     {
@@ -3471,10 +3306,10 @@
       "title": "CHATRON instala-se em Oliveira de Azeméis com investimento inicial de €2,5 milhões",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb3NxSUVjUU1zWk1pWDlRR0ppN2YwNG8xMm12ZDh4RDhRbFJNaUJvVnVsUnFhLVgwbVpodWJibmFhVnpsQjctNF9iZDRITDVrTlcxaFA2clFsNkk5cVNHQ1lmOGhvN1kxUGFSa1p5RVhRMWVJRExLMGIxdlpqajJSSzZBNVJ6V3U5Nm53UTRpRzJQZEVBR1R3Zi1WSzhFNTlQMUc3UTJJSjVzZ3gzT2Jfdk9oaVM0WlhtaHhrWU1iRDB6MG1wSDFoaA?oc=5",
       "published": "2026-09-02T07:00:00+00:00",
-      "publisher": "SAPO",
+      "publisher": "sapo.pt",
       "country": "Por confirmar",
       "sector": "Indústria geral",
-      "summary": "CHATRON instala-se em Oliveira de Azeméis com investimento inicial de €2,5 milhões &nbsp;&nbsp; SAPO",
+      "summary": "CHATRON instala-se em Oliveira de Azeméis com investimento inicial de €2,5 milhões &nbsp;&nbsp; sapo.pt",
       "verification": "A validar"
     },
     {
@@ -3720,17 +3555,6 @@
       "verification": "A validar"
     },
     {
-      "id": "59fa2e00dd0269",
-      "title": "Indra pondrá en marcha en As Pontes una nueva fábrica de vehículos militares con una inversión de 18 millones",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWG91ZExzQ3RrYXVuc2VrSHU0UEVhNmFKV2NjX003SjlpLTJvTlhleTNaOFVpdUozamVDQWd5WlhTYl9fQWNvUGRkRXNUZTg3eXI0TmYyQ3RfaDQ2UGJIZGFUMTRLX3pVUFBwRzlaVVBDd0NMZnU5LXRZYW9NY2dLWFRlMS0xaWdOck1WSkpSLUxkcU9QVWU1QmNZWGNQZjV3ajZMWk80RDB5aWtnQmlBOHRfZFVjMXdiRmw0NnZfSlJ1T2xGRFprVDJR?oc=5",
-      "published": "2026-08-02T07:00:00+00:00",
-      "publisher": "Infodefensa",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Indra pondrá en marcha en As Pontes una nueva fábrica de vehículos militares con una inversión de 18 millones &nbsp;&nbsp; Infodefensa",
-      "verification": "A validar"
-    },
-    {
       "id": "814081c1f4150f",
       "title": "Multinacional alemã aposta em Portugal com fábrica para data centers",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDlYZDh2dmN4R0stQmNqT013XzJyTjVWZ0YzUFdIMU4yQ00teVlXcmFBdlp5R2E2ZUtFT2pGRHFRaF9ZbTJaYTd3RXRReEZfTGZHZVBnXy1SNlN3RTI4cVZFTlY0Q1prZXlkUjZ6MmxKRVlwNElVUXkxbnA1ME1qbEFMRzNEcVM0ak96d1MxOTlRQ011Ym16Sjd4RUdITXlTS2p4UlFnc3RCanJJcy1jTWdsallMNFE3QUU5MmF6UGRlNUFyQXplS3RfUHg1M202TWlSZg?oc=5",
@@ -3863,17 +3687,6 @@
       "verification": "A validar"
     },
     {
-      "id": "6a281835d6e9b3",
-      "title": "Hennig investe 51 milhões em nova fábrica na Figueira da Foz",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0V5RVJ5cFpWVi1pS25LSGRncXktcDdubXdXRkc5WVV6MnJSd0tjSXhGc1FDUWF6QnVtUC1OTTd4ZWlBVk43aHhSeS1MeHVSMFp4WkJjLTMwQUpqUDh6NnN6Tnl0UW9PVVNSZDZDbWh1bUtrMXVKWVBtdHVGa3NtRTZ0ODVaU3ZsMVJLSGVHMmJKM25OQmZrY1RyUURUUndEVzlrdkRzRDJsU3M?oc=5",
-      "published": "2026-07-24T07:00:00+00:00",
-      "publisher": "Supply Chain Magazine",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Hennig investe 51 milhões em nova fábrica na Figueira da Foz &nbsp;&nbsp; Supply Chain Magazine",
-      "verification": "A validar"
-    },
-    {
       "id": "202e5e52fde0fb",
       "title": "Hennig investe em fábrica na Figueira da Foz",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZkc1BmNDRGM2E5WXRuazEtQXRWNlg4cnZYTjk3UlBQT1lwQjRKV0FaS3U4cm01SjFaUWIteDY4YXVTTDBpSkVITVhDRk1MX0lPaFEtdWxCbzNoU2FZb0xGai15cXYzT3FZZlZwYXZQMW9jQWp0ZGNCV190SlpiQ1RqWlBHM29FV0duVw?oc=5",
@@ -3882,6 +3695,17 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "Hennig investe em fábrica na Figueira da Foz &nbsp;&nbsp; Vida Imobiliária",
+      "verification": "A validar"
+    },
+    {
+      "id": "6a281835d6e9b3",
+      "title": "Hennig investe 51 milhões em nova fábrica na Figueira da Foz",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0V5RVJ5cFpWVi1pS25LSGRncXktcDdubXdXRkc5WVV6MnJSd0tjSXhGc1FDUWF6QnVtUC1OTTd4ZWlBVk43aHhSeS1MeHVSMFp4WkJjLTMwQUpqUDh6NnN6Tnl0UW9PVVNSZDZDbWh1bUtrMXVKWVBtdHVGa3NtRTZ0ODVaU3ZsMVJLSGVHMmJKM25OQmZrY1RyUURUUndEVzlrdkRzRDJsU3M?oc=5",
+      "published": "2026-07-24T07:00:00+00:00",
+      "publisher": "Supply Chain Magazine",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Hennig investe 51 milhões em nova fábrica na Figueira da Foz &nbsp;&nbsp; Supply Chain Magazine",
       "verification": "A validar"
     },
     {
@@ -3918,17 +3742,6 @@
       "verification": "A validar"
     },
     {
-      "id": "97b34bf75b62f7",
-      "title": "Henning investe 51 milhões de euros em fábrica na Figueira da Foz",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmhmOU52ckpoUVE0VTcyb1piYnRLVUJGajhWajJLdS0xd3BQWHlENE54LUJ5c3VFaGhCdy1LTFJDSFZJdDRDYm9uVTRHMHRNZHN2OTdDSXFHVk9COG02NVpnQVdENGFZcGIwekJaTm1NY052c0xZQlBuWmpDbldldVZWTHFzRDIwc2NONElTLVhnVGduMjNMZVdn?oc=5",
-      "published": "2026-07-23T07:00:00+00:00",
-      "publisher": "PME Magazine on Google+",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Henning investe 51 milhões de euros em fábrica na Figueira da Foz &nbsp;&nbsp; PME Magazine on Google+",
-      "verification": "A validar"
-    },
-    {
       "id": "2fbdbb25c8c9c1",
       "title": "Alemã Henning investe 51 milhões em fábrica na Figueira da Foz. Estado apoia com 7,7",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGtJbDlGaHJkNlhrbERrYndjdUlXV05RdjJ0dnRUN1RMMXNIa2NadmlIeTVvSWMyVGRZZmlVenpSS2tqdGtHaDh2dVZ5alE2OHFWNWsySElWUVloUnh0dW5sczV2Ri0wOVBsWGE2anV6RG5tLWwtVG1CNWdsTEZ6S1Y3MTUzMmtpa3lRdXNFcnVBbjEwLTRqeG5xVmE3WVpOMlpNM2hwLWw2dEpvQl9feHVJRUFNVU9hOEMtTzdRaGpKZS1IQi01aDRHMzlHM2JoSkpET3pTQU5FQdIB1AFBVV95cUxQbDh5QV8tQnpZMEk4bTRQMmVEVnV5Q01MaWI5dUpqYW5DaW45c3d1Tks4bHZxek9WTXFXd0dEQktzVEU3Y0c4a0NTeVpCUWVzMjdTdzFnVU1ENE56NHZWMjFWbnMyVVl4X0txOUk0ajRLR2pXbTBuN2lzSU54TWFWcXZ4SE9mZ1VjUGhqZzVRdzdfU1hmeVUxLXlCUHIxczVtSk9lZTVCMVFQUWZ3S0VIQXhURlNUdjhqc0VXLTF2UXVQeE5YOVJPekFqWk5ocjdmeDRTaQ?oc=5",
@@ -3940,14 +3753,14 @@
       "verification": "A validar"
     },
     {
-      "id": "e521c394c85c56",
-      "title": "AICEP assina contrato de 51 milhões com a HENNIG para construir unidade industrial na Figueira da Foz",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLU9mdGxZYlFIRExRTmMxZXdrWTUzYjVMd0Eza1gyczBKRll5WjFiYlZPNmJMMDFMbW0tY1g3VTUyTnJfaW5lbjJhUjFzZUdPYy1la3ppMVhJYjFWcWFqR2haZjZ6U3FqMEk1TVU0RDM5RUM1TkxvWHc0M2tCRnZaTi1sY3VmZjUyNUtjOWhLSlhBUmpUUjRncGpPdXRUYmMtSEdUTXZldUJsX01wbWQ4MmRmVjdycE1keW5uNERpVUFTTS1rU1ow?oc=5",
+      "id": "97b34bf75b62f7",
+      "title": "Henning investe 51 milhões de euros em fábrica na Figueira da Foz",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmhmOU52ckpoUVE0VTcyb1piYnRLVUJGajhWajJLdS0xd3BQWHlENE54LUJ5c3VFaGhCdy1LTFJDSFZJdDRDYm9uVTRHMHRNZHN2OTdDSXFHVk9COG02NVpnQVdENGFZcGIwekJaTm1NY052c0xZQlBuWmpDbldldVZWTHFzRDIwc2NONElTLVhnVGduMjNMZVdn?oc=5",
       "published": "2026-07-23T07:00:00+00:00",
-      "publisher": "Link To Leaders",
+      "publisher": "PME Magazine on Google+",
       "country": "Por confirmar",
       "sector": "Indústria geral",
-      "summary": "AICEP assina contrato de 51 milhões com a HENNIG para construir unidade industrial na Figueira da Foz &nbsp;&nbsp; Link To Leaders",
+      "summary": "Henning investe 51 milhões de euros em fábrica na Figueira da Foz &nbsp;&nbsp; PME Magazine on Google+",
       "verification": "A validar"
     },
     {
@@ -4050,6 +3863,17 @@
       "verification": "A validar"
     },
     {
+      "id": "77f4ede150aa42",
+      "title": "Conoce los detalles de la gran fábrica de cerveza que se instalará en Utrera para producir 75 millones de litros al año",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPSGNId29ncVNlaFg0U0lPX2E1WTFDZG05TU4xUFJGMlA0b2xZOE1Ebl9uSnNwVFJUa3ZlNkZKeUkwUndicjBzbzlmbDI2bzVmTDNLdzNnOFdnOW1MWmtxa3BXNkREcFRxVzFULWVWdk9CNWNubkJwalNaeTZhWHF6M2ZlaU1pZW9MV2VQS19XQUVGS3EySnFuenJ0ejZwcUZTdlFoN29iVGdYTTc1eVhpamZPZ0tURWVQckU3aHpqV3NjVl90TWxjZVJicXRud1NjOEFBN3N6Zzk5ZlJvWmR0dXE0RHQweEwxQ1BBVk1mRTNtdFV0TzU1a1ZURVZUazdIRmd0ZW16T1BXNGtCd3dLWjByMA?oc=5",
+      "published": "2026-07-14T10:00:50+00:00",
+      "publisher": "www.utreraweb.com",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Conoce los detalles de la gran fábrica de cerveza que se instalará en Utrera para producir 75 millones de litros al año &nbsp;&nbsp; www.utreraweb.com",
+      "verification": "A validar"
+    },
+    {
       "id": "a4e4750e0c59b2",
       "title": "Spurgin : l’Allier attire un nouvel industriel du biosourcé",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdWp2Y2pEZGVkb0dkUXVjTm5XV2wtTE5XVE5hR25sMUpFOTQzeGJuQ20wcnpHVGRfVy1GTHFlS1pZaW9QR1ptUmtlWER5WmtLVTBpa2J3OWdJcDFTZl9hLV8zczBHTzlZc3U2QUwxRlRBTjN0NDByZDU2bkt1cnl0dkNyV2IwWUJnM3UteDRMaw?oc=5",
@@ -4061,6 +3885,17 @@
       "verification": "A validar"
     },
     {
+      "id": "5661a21458873e",
+      "title": "Mercedes celebra la ampliación de su planta en Hungría y el inicio de la producción de la Clase C eléctrica",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdkdUOXo1ZXRQLXkwRkJoZVVFUmNQSmRQdXRLRzJ3WWU4XzZGUHhvZ29PN3RsZ0JYWE1KbDA3TDZpNFI3RmZhSlRfWHBJQ1RLRTNzbW9pLVRRcFBIbWl3bXZHLU1rWGRINzhYXzFqTEJBRHRud3FnU3E3X3Rzb2Zyak93Y0ttZWFmZThtcFZYZl9uODBBUG8tcldvR25RWUVuZHVPel9tTEtEZG5iQzRWUXRMWGJQblBwUXRuMTZUUVRiN09Gc01kenc0bnVJWmhnQmQzcnJLZFNZZ3NodThN?oc=5",
+      "published": "2026-07-14T07:00:00+00:00",
+      "publisher": "electrive.com",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Mercedes celebra la ampliación de su planta en Hungría y el inicio de la producción de la Clase C eléctrica &nbsp;&nbsp; electrive.com",
+      "verification": "A validar"
+    },
+    {
       "id": "d91770bd8fb7f7",
       "title": "Galeria de A nova fábrica urbana: o eco-parque industrial de Torrent Estadella, Barcelona - 26",
       "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNaUpwSkNwc0NPTGxhNzM2SFRmcEpvQlUtaVlEc2VHV25ibFc3aTJwclprMjZycDFVLWFKbzlfZ01Qc3BNUGdJcTc0Tl9XRHRJdHgtX3l1dU9jUFdzMVNnaHFqNkd0cjRtNXd2UlA5Y3Q0SXowZjg2NE8zTVhnY2h6Vnh5YWUycWE3Q1BmT3pVX21HcE5UbnFSS2lORS1CeU1INGg1R1FkYzBHRHFVOHRwbFRCRGJRSE1FUnBwMFR2ZXlBbmRwT3VZTmJfSzJ0WllfZ0s1UEpIMV95Zk5GYnRVMmlaSzdST0xfaFd5RkpLeEV1amFMaS1Xemtka3dxS09tZnFNRDlsYWNlbDN4eDBQY0FKWTU3Rjl1dXNPSjgyLUV6X05Gc3RKVUo2MEJVRjJFUzlFS19hUDJ2aTk0RTNPYnc0dWx4ZVFMcXBZeDRScHpVRXRubVlNUHY3emhTcURV?oc=5",
@@ -4069,6 +3904,17 @@
       "country": "Espanha",
       "sector": "Indústria geral",
       "summary": "Galeria de A nova fábrica urbana: o eco-parque industrial de Torrent Estadella, Barcelona - 26 &nbsp;&nbsp; ArchDaily",
+      "verification": "A validar"
+    },
+    {
+      "id": "2c6ec724e3a79b",
+      "title": "Pangea inaugura una planta en L'Hospitalet para fabricar los motores de la carrera espacial europea",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPajA2Z2FiRHNDdEwzUHBTWEFtY3VzRTh1X0hYVXRxZjVhaUVHNFE3Tlp5SllfUGs5dDhWUTRxd1ROOG5Ua29Md1drdkJuLU9wclZJOGNRSWp0TnJnMER1NGNZZVNqR0pjelFMSXlwRmJfbjN2M0c0eXhVbEhKWlRKM3JUNnVPczRKZTlHb3FTZTQ?oc=5",
+      "published": "2026-07-13T07:00:00+00:00",
+      "publisher": "The New Barcelona Post",
+      "country": "Espanha",
+      "sector": "Indústria geral",
+      "summary": "Pangea inaugura una planta en L'Hospitalet para fabricar los motores de la carrera espacial europea &nbsp;&nbsp; The New Barcelona Post",
       "verification": "A validar"
     },
     {
@@ -4127,14 +3973,14 @@
       "verification": "A validar"
     },
     {
-      "id": "26e87654989187",
-      "title": "Plastikpack Maroc investit 150 millions de DH dans une nouvelle usine à Rehamna, créant 200 emplois",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSkRNWDVpYXFacXZ5dGFncjg2bkE5MVVSaVZEbE4zZjhvMUZGNGQySkluOEwtOTVVck5Hek1FNzhBbEtfZzlXY2s3WTFSVEg0Q2hGcmFJVFpoWHp4R1IyVUdvdVFMTHVFRGpmTU56Wi1lN1FUQzlzcktUYXZ2MDYwOEVNYVBnb043dS0yZWI5RUtHM0R5V1RkNnk2SGQxNzU4TTdlUzBpSWE2Y09Wb0pkVWQzZmNTN0VYTVJ3Z0xiM2xyeFpTeGJFNWY4MVgtX0JoQzlBZlNDZTBTeE5lNEN2N0dxSEFYeXQwd3RjN1JQcFJ6cUxKalRvRjBINVo3MENPSzJBQWlwOEk1eGVvRFdYOGVpd2s?oc=5",
+      "id": "ab614d416ab583",
+      "title": "Ebro consolida su fábrica de Barcelona con una producción de hasta 250 vehículos diarios",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeHU4VU5zV01scWVWNWFxTDlKSXlzNVNqS3l4bGdmWXRnZms2UUV0Smt5cVJGaHlfNFF1eE1NcHcwREc4Zm5teVZlMzBQX09DTHJIdm9ZbTg1WF9yNk9hY1o4U2MxRlNBYW1tdEdPZXBLaXVMY0ZwX1VKQk94al9odENNUnQ5YU5lbkE5Q3Ezc2hRRUhjQU85Qjdxa2s1XzM0UjFjWUUwNXF2UFd2SXF3blNoV0V2Nnd1TVFMaTVPYzMxUGJUeHpjWldJZlFGc1cxVUhGci1NNEg0REVIcVFsellR?oc=5",
       "published": "2026-07-08T07:00:00+00:00",
-      "publisher": "L'Opinion",
-      "country": "Marrocos",
+      "publisher": "Interempresas Media",
+      "country": "Espanha",
       "sector": "Indústria geral",
-      "summary": "Plastikpack Maroc investit 150 millions de DH dans une nouvelle usine à Rehamna, créant 200 emplois &nbsp;&nbsp; L'Opinion",
+      "summary": "Ebro consolida su fábrica de Barcelona con una producción de hasta 250 vehículos diarios &nbsp;&nbsp; Interempresas Media",
       "verification": "A validar"
     },
     {
@@ -4168,6 +4014,17 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "MOPET, une nouvelle usine de recyclage et des emplois à la clé en province de Luxembourg &nbsp;&nbsp; L-Post",
+      "verification": "A validar"
+    },
+    {
+      "id": "0cfc4130b2ed7d",
+      "title": "Huelva acelera su apuesta por el hidrógeno verde con una nueva fábrica de tecnología industrial",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGl0M3RJa00xdDVkRndhYnZIOHlTOHFVUi16UnlXRE56RUsyMHhnc01JcnV2WEhtRjB0RDQ5QkFXbFk3NC1wNVBPZVY2bEgybUpfX2h4MXRMd0ZBUzdtYkd3Y255TURJTWdzWFVJNEhxSTg1cXp2cWZtQW5jV2xoNzhIbUkyX1FtYjRjcG90YVJZMkMzQW80dWJiZURYeVFMTElpenFzRTFhdTc0Zk1kWFowem1HaVNaeHl5Z3BpdFlpc2pUXzRqdEt3SzJFWHBw?oc=5",
+      "published": "2026-07-06T07:00:00+00:00",
+      "publisher": "Industria Química",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Huelva acelera su apuesta por el hidrógeno verde con una nueva fábrica de tecnología industrial &nbsp;&nbsp; Industria Química",
       "verification": "A validar"
     },
     {
@@ -4237,6 +4094,17 @@
       "verification": "A validar"
     },
     {
+      "id": "80e90bf0c1761c",
+      "title": "La nueva planta de Campofrío en Utiel alcanzará las 61.000 toneladas anuales de producción cárnica",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWlJ1OHpnMGJwRjZYSlBlU2w0VzQwVlhSWVF2U01JVFlqY1hia1o0MFdvUHdWV3VwZjBmQ3gxNHREY3lydk1KUzNITWdYRnVYTlBIQ0V3S0pXU3gyRVl3ZndwblZGMnJYaGxGODd0aEx2SnBCTVl2RzJjU21IT2w4bWtrZHFUZ3R3Qld3M2lha01ZQVg0VWNKbW5pTE5FbUgxSk5sUVg5LVVyZFUyRklXX0s4eG1uRmpMQjVTTlYxYWhlRnNva2Q4VnF1Z01FVHFjWTZ3SUFvNzQzR0IwbG95Mw?oc=5",
+      "published": "2026-07-01T07:00:00+00:00",
+      "publisher": "Valencia Plaza",
+      "country": "Espanha",
+      "sector": "Indústria geral",
+      "summary": "La nueva planta de Campofrío en Utiel alcanzará las 61.000 toneladas anuales de producción cárnica &nbsp;&nbsp; Valencia Plaza",
+      "verification": "A validar"
+    },
+    {
       "id": "dd5ac0bc2a0191",
       "title": "AICEP assina contrato de investimento com Lufthansa Technik",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS0hBTXFIeGw4QWlXY0pER3hrZ0FwbWVab2FrYmdxN25EeW9GSDlLaG5HRExNd0F4R3h4NUV2eUFHNWZXbDRPMElpaFM1eUdUaXVaRU9ud21CQWR0YzNoTnlkd09OTkY1cWlBb3J1VGp4U01ENTRVRWZUaTBjX201N1FJLS1fSi1qVlc3TkY1QXdiZkdNSFlSN2pYM3RFdVlDdlRSamMzU2NNQQ?oc=5",
@@ -4270,6 +4138,17 @@
       "verification": "A validar"
     },
     {
+      "id": "bfe09000a016f2",
+      "title": "El gigante chino Gotion recibe de Industria 138 millones para sus dos plantas de baterías de Valladolid",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS2xpaUtoRHZTVGU3SEhfUUQ1NlVZRkk1MXFZQ0tqbnFEUXNscnBmMWlxTUdrcDA5VVJmTXBoUnVuTVZWN29FTkFybW5qZlpVa1dXdF91OW5yU3dqc1NfM1R4X2pkc2lMSTl5Vkl5cFpKVzRqZ29QaDk1QVdtcXRLRTBEd1ExSUFRRE5FQkFvdnZYWmp2dFQzVEV6c2hvUFc0aUFRRUVGNGFwSEJXRWY4LU1jdWlUdGpfNDB0WFlnaEEyTzZuVTBNOTVJOGpIeFZjeEN1U1NqVEFZVWQ0ekhZVzlQVGt2UdIB6wFBVV95cUxOc3VFZHRWa2EyS3NBODNCamRNREFLTmh3cDhrV1JCUW90Z1VlZFVBVWJXTGd3UHd5VGV6TkVXU1B2Z2JWak5MZVk2UTZhV0tHUGdDT1g0S0M1U0kxanBySjZ3bXVXRHZGcEl0RWZmUDYxanVZWGZVczRKNEJRUTFUMzZ3b0daUmdHcXB2ZTVFdlBWaDZWemJESlg2OFdDdXFzV1FvSTN4X3EtU1NReW1LSFl2LWh1NmxNWEFac2VrSkczdFk4UUJzcTNELTRxMzRSZlZLR1NscXlVMFc1S1VWRzFyaDRFYUE3Qllv?oc=5",
+      "published": "2026-06-30T07:00:00+00:00",
+      "publisher": "Diario de Valladolid",
+      "country": "Espanha",
+      "sector": "Indústria geral",
+      "summary": "El gigante chino Gotion recibe de Industria 138 millones para sus dos plantas de baterías de Valladolid &nbsp;&nbsp; Diario de Valladolid",
+      "verification": "A validar"
+    },
+    {
       "id": "51d9e84db38239",
       "title": "Plasturgie : pourquoi le mouliste tricolore Plastisud acquiert le suisse Kebo",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZUdkSlBqSGswTmxNY2NpYzhUMEh1VjZFVHBkX2ZnMUdBVGEtU0xfSEFjTWNJblVXRXNiQnpLcDA3N1BOcVI5V2g2eWpSVV9ybGlvR1AxbUxfakdjU2tPZXRpMmhubGNHdjltSS1QaHFhdVFreUFBQTdBX1I3ZndaWkFuc3B1cEtQWnNrbmpvRm0wVUFHZ2Q3WUxoeXRYeVd2bDBEY243U2pLeFRXTGd0M19vYU9Nd2ptRHdPeThyb0FKSUJlTm5kUXM2bG9UV0lKbVlwMGVtVFpHcjdqVWY0NmFFcXRpNE1MVE5iUGlqNHhfTEgzaFBFX2J6TzVZSXVoSVdmWGQwX0QtS3Z0SUNoSThtMEhvb05IOHpPUw?oc=5",
@@ -4281,25 +4160,14 @@
       "verification": "A validar"
     },
     {
-      "id": "17477d6aa3874b",
+      "id": "2601992c299cf2",
       "title": "Governo avança com Estratégia Industrial Verde para atrair investimento",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN2JRV2szUUtEVERPMXFaOFFqUFE0b1V4SkprMXR3ejkybldpZlFSMDljYjI2U0k5VDlKYWFUSU9tSFowdVpOTXZkYnd5WWZZMEpJaWNNQXp1bTIwVzA4Wkd3bEJVVkFNWnIyUTlDbUtlYy1lbHZuSEczSFVEemlLN2pVOHR3aWg3S0ZYaWJweDJfUU5DMmozcVpacmV3QjAyOERqZURoWDdadkZKbUtKRlU3NmNVaUU0OEJuZzBtNXlBMWR6SVpz0gHCAUFVX3lxTE5FbGtXMUctTjhkMXNDb3dlak9LTVNQR09TMFRBMXFqU3dRWjVFeFAwVlhPQVdmWHdIUHFtbDhIR05kQlpaaHllcDByWGlCb0w0U0FMUlBlOWRBNU8zY2hCSnBmTm5iQnN6cnpDV0tyYjhYU2JTaHJlT0tNUkh1LU1TYzZkVUJBbm1hMXBHYm8zRGF0b1JacE03MTFsSk9PWDJzZnkzbGc4Z185SVZiR2FzR3NTcFluU2ZKN3pVVFBoQWZR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPanJyN2puYlJTNXBLanE5NFNtV0JwSlh1X1dSZ1RyVWxZUl9hQzg0MkV2Q1RZQWJOQU5yWGJFOTlfQzRfTWlhVTlTS1ZPNXRONEk1OVF2SE9IQnhBN0hMMzE0eV9GeG1ua0dVMHBhMExCRTRxczhRNndXckQzRldRdjYzLVpYYy1XdXVZT2lkcnRCdWwzbnFnQzBDeUNMdW9zRU5sREE3WTA?oc=5",
       "published": "2026-06-27T07:00:00+00:00",
-      "publisher": "Jornal de Negócios",
+      "publisher": "Observador",
       "country": "Por confirmar",
       "sector": "Indústria geral",
-      "summary": "Governo avança com Estratégia Industrial Verde para atrair investimento &nbsp;&nbsp; Jornal de Negócios",
-      "verification": "A validar"
-    },
-    {
-      "id": "f41c5b4b5888aa",
-      "title": "Tunisie : Autoliv inaugure l’extension de son usine à Zaghouan avec un investissement de 84 millions de dinars",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX2hnYVhjcjdGdHZta1J3UXMtaGJxdmc2dHVNcDg3U2pSTDdlTE9zRkdFWVhjSWpzWnhORVg5RGpzendyOEVGckRwbUh3cnE0QzllMFh4cGlFc1Fwc1prb0J6SU9WQjhEalRNcnk4N2tKeXJ2U09fdXB0MHdoX1YtVDhRWXE3THVKQmNFWE5EaTRQUWQ3b1VrNExHcTVkQnlNdmtiU0E1VjR3aWhXS200YW5USmJ4MzV3TzA2TWpiY25QVWpoYmNaTVMzUE03QnppTThGTjhCTzlKdWVHTGFZd3VENHl5MG1tdU9QX0pZUFk?oc=5",
-      "published": "2026-06-26T07:00:00+00:00",
-      "publisher": "Webmanagercenter",
-      "country": "Tunísia",
-      "sector": "Indústria geral",
-      "summary": "Tunisie : Autoliv inaugure l’extension de son usine à Zaghouan avec un investissement de 84 millions de dinars &nbsp;&nbsp; Webmanagercenter",
+      "summary": "Governo avança com Estratégia Industrial Verde para atrair investimento &nbsp;&nbsp; Observador",
       "verification": "A validar"
     },
     {
@@ -4534,17 +4402,6 @@
       "verification": "A validar"
     },
     {
-      "id": "8be4b70f177ae9",
-      "title": "France Innovation Plasturgie 2026 : innovation et compétitivité, moteurs d’une filière résiliente",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOWDFxRkl4YkZkTFRlTVBTN0owMDMwYVZrQ05acEF1X0NJTDVybzNoanR1R3BoS1JMMmFUdG1nSHAtbkk3bWVCZTRZMXhsTEdRUHItTEQ2V1BYOEpRdDE1UGpvdVlMMTQ4VXRmMGJ2WFVWYlBOOHBQeGdqX2RqZGtKek9KU1NreERLWTdUTlpiV3dHUDQ1YThhQ3BaMGtTQlZOd2kwcUt2dnB1bktrUldTZTlURjRjU2FVSUNoVVo5NGgyOGkwd0txeEFPeF82akJOQzFWM0REeko1dzUySTQ5MkpZb1lJVU5UZUphVGlKdy1tZTA4WlFyVmlLWUE2Ukx5d0FpSWM2ekx4WXE4VnVqRERkX1h2Mk1NVmM2Smt4dDJSbU56MkloM3d3SmpKUFhoYkJjYw?oc=5",
-      "published": "2026-06-05T07:00:00+00:00",
-      "publisher": "L'Usine Nouvelle",
-      "country": "França",
-      "sector": "Plásticos e injeção",
-      "summary": "France Innovation Plasturgie 2026 : innovation et compétitivité, moteurs d’une filière résiliente &nbsp;&nbsp; L'Usine Nouvelle",
-      "verification": "A validar"
-    },
-    {
       "id": "bf0a970a64f81d",
       "title": "Sines, “Megalópolis” industrial e digital aproxima-se dos 10% da riqueza nacional",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS2RCZnhxYktXazBPQjBUQVA1YXpta0c2c1lNZzZ1clhSWVdzcld6WFh3VDNHNlRVUTNEd1QxQUVzME54T3FDOWJZTFVKRWFMY3ZkQXU1SjljalJpaU9ybEFVUEhpNVNhU0FPYnJYa1RvTWZpaWp4WjVwV0FOb01pMGlFd2p1X1IxMEFZeVFrdnE3LWxmT1FMUDNhUmJYTzR5dlVyMTVXU1ZONDI2Q0E?oc=5",
@@ -4644,6 +4501,28 @@
       "verification": "A validar"
     },
     {
+      "id": "2e1bc1be6770e2",
+      "title": "La nueva planta de Tvitec en El Bierzo declarada Proyecto Industrial Prioritario por la Junta: 190 millones...",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRXNpX1NNUWFVaE8zMjMzb2ZXOUMxN3Y5QkNTWlFtbUIxdVdVVkZLVmZyREdaUlM0LUhsbmZrM0h2aGZ6dWk3SV9TOEQxMXVpLW91WXlFMlZZTDQ0OEN1d0FVbG1LS2pja1JDNnA5anE1cEhGOTVqVTUtV0dTS0FtVzBORi1feFl1WjN3Yk90YzhYZjJVQmNsMTF4RHdkMlZ4UXdxZDg3N01xcURXV0dPQWtrMnZ3dndLejlCOW9FLWYxN3Jxak8tMWtOdFc1U2RKQ01CSTRtcEpwN3ZOUENRTHRSMERDdHc3ZTIyRGd0ajZ2bWtPQlp5Q3JZb9IBgAJBVV95cUxPdzlJR3E2ZjdxRU9PSDR3Qkp4NFZzUnFqanQ3LWY0RzJQZXFScGg2NnBIdXhJMTk3ZTNiclc5M0JWRnNfYlEweTgzUVZZX1VRdUxUZmZzak5JbXlrWUxfUllHWGZWVnJ4eFA0STdhX2VIX1FpOWxUdmUxbDdwaWx5d3czTVV0OGsyRGNXVVI5YlRkdjFLekIzTzNiZjF6UnZOWTE0R0pkczY0c2pSUXgxYlczOXhhaHhpclVqMV9Kc0VjRmdWRlF2bkxLOUtpRlk0LXBOb2xBTUprYV9uUWllUzNWZ1luejJQeTV1bkVFWkJyenY1UXFCUTNnVnMtcjBE?oc=5",
+      "published": "2026-05-28T07:00:00+00:00",
+      "publisher": "Info Bierzo",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "La nueva planta de Tvitec en El Bierzo declarada Proyecto Industrial Prioritario por la Junta: 190 millones... &nbsp;&nbsp; Info Bierzo",
+      "verification": "A validar"
+    },
+    {
+      "id": "c94a0c47811a37",
+      "title": "La Junta declara Proyecto Industrial Prioritario la fábrica de vidrio de Tvitec en el Bierzo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWlIzYnRhQXY1Si1qYUZTem5BU3FxcVJWd0RTNVV0UTdBdWRmOHdjamVVYUxfWFM5TUJ5SGxSOUN1aEtuNVBETkFVSUg3SnVSbzhJbDItTDZXdnV1cXdLbFJvMWN0bGJUTFFDTVZDVFhlb1luZDJNUTVmZGFyOVJHQ0Qya2dOUVo3UnBNRFVITU9kbHcwLWxGTmlNeU1FNDRxNGUzNjdZTFhmak1Hb25wVHpKb00wTG1TMkZYa2pGbVY5bzhMeHMzYtIBzgFBVV95cUxONVNnMURjOXBmd0xuczV3U19KQjByTzhJR0lOTU5VbVZQTHNUcENVdGU1dFYwY3MwWGRxVk5ueUdJaHVVZHlqX3Vib3F5S1R6ZDRMZ1RyMUFhaVp6OUJCRG9obGNRbVZ4RmRqNHZJTU1naFAxUjluWnFVNlJzTWxzU1JtWlMxeWQ4WmQ4TjJmLUlvbTVvblBMaE10ajd2aVJ3alJIRDJ4YUFMNTJmeFdhX1V4VjdBUDdiUlhfSlAxR0drTjNFUVA4aHRqal94dw?oc=5",
+      "published": "2026-05-28T07:00:00+00:00",
+      "publisher": "Diario de León",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "La Junta declara Proyecto Industrial Prioritario la fábrica de vidrio de Tvitec en el Bierzo &nbsp;&nbsp; Diario de León",
+      "verification": "A validar"
+    },
+    {
       "id": "df581a13161f57",
       "title": "France Innovation Plasturgie 2026 : United Machining, un portefeuille complet de machines pour texturation et micro usinage de moules",
       "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPdUZYeFVYT01Id2hGMnVoVUE0aUwwN1F0SG8tSWtPOTZMVl9acEFpX2xrRzRST2t2QXZEMXNoZnlSMWtDTjh4U3oxSFJzZXNmVDFCdmpOMEJidDRQRWlpOVZTYlhBQkNfSFNVSmRKeDdnSHJ1VU1KcVBTUzZFU2JUU2lnYWRwb3V2LVJiN1NURWM2WW5STm5ybnFYUjJqU3JrMzVVSXFiVWJkMlAxR3JGeXVuYl9hRVNLMTJaYnZIN1pMNlEwazBSYWs1WGJLMHBJMGwxdkZBNS1rRDlJcDh0MHhKQk1xeFRrbmVwRlg4VzdNNzhlUGp0YmE1MnlNR2dsU19iZm5ZLWU5SlI4MTVRN0ducmpnV1lwOXlNY1J1VDJtVDBBdkNHZXBsWTd0T3N1NnJaNW54aFVwaWF5THAySDJIdHI?oc=5",
@@ -4652,17 +4531,6 @@
       "country": "França",
       "sector": "Plásticos e injeção",
       "summary": "France Innovation Plasturgie 2026 : United Machining, un portefeuille complet de machines pour texturation et micro usinage de moules &nbsp;&nbsp; L'Usine Nouvelle",
-      "verification": "A validar"
-    },
-    {
-      "id": "64d9f1e4903509",
-      "title": "Chen Hsong plantea un ecosistema digital para conectar planificación, producción y mantenimiento en inyección",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZE94aG1Ub2hoam0xdEI2eTBuRTBQS0pnVndaVFZYMVMzU1NLM2NzUmR0b1Nsa0hIeWdaVWtqTmFBOU9TbDJnQTJTMUJuYkFQbndqTk8yTlBNMmNYY2ViZTIzT2hWY1pDaWpHc191akc1VlVXeHV3czJxdldnNFVXNmFLWURObFhwRzdENDVzMldKQ3NUN1ZpR2MxcGx0b3VMM0dKRDdhWWNJMWFNU2ZyVF9tT2diTVVKamNHdm5zenJRWUF1TGtheXhVd2VVZ25sSVE?oc=5",
-      "published": "2026-05-27T07:00:00+00:00",
-      "publisher": "Interempresas Media",
-      "country": "Por confirmar",
-      "sector": "Plásticos e injeção",
-      "summary": "Chen Hsong plantea un ecosistema digital para conectar planificación, producción y mantenimiento en inyección &nbsp;&nbsp; Interempresas Media",
       "verification": "A validar"
     },
     {
@@ -4710,6 +4578,61 @@
       "verification": "A validar"
     },
     {
+      "id": "a34cd95d99bd4f",
+      "title": "EM&E Group invertirá 50 millones en una nueva planta industrial en Guadalajara y creará 300 empleos",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLWlhcFI1NTVwelBrbEpHVDgwclhaclRUVm1qaEZ1ZTlYeml0NXlkMnhTSGVMRU5xVUstYmtuOGUyaDF2bDFHSVNOb2txVkhsNThLTm9PZVFja1VYZVBjb2VCUzNUemdqRXZEOU9tM1F4WTZWQVQ4RmY1UU9WWUdmeWJ5OURKX24ycWpJaHBPQWVIbnFlZGhEMmFQajAyTk9Ka0h6T2ZHYXdaSXRoWGFNTVd3VXJ2WXFaNU44b29CZEE5VnU1UjVtaHdzdGdUa28?oc=5",
+      "published": "2026-05-22T07:00:00+00:00",
+      "publisher": "- Actualidad Aeroespacial",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "EM&E Group invertirá 50 millones en una nueva planta industrial en Guadalajara y creará 300 empleos &nbsp;&nbsp; - Actualidad Aeroespacial",
+      "verification": "A validar"
+    },
+    {
+      "id": "c44bbeeef879a2",
+      "title": "Escribano (EM&E) invertirá 50 millones en una nueva planta industrial en Alovera (Guadalajara)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlU1blFQWU1FSTVSTjBwUk10N0ZZVmxsREYwZVJTTUhpWFNoRXAyWjJhbFNkN3RzRjJ2T3UtUm1jbG5UbmlxY3k3Q2ZjeW8yM2dVUGp3YWE1WENOVnoxVW1SZkdvUGg1QjNnU2dWQ1M0T1FiSGpTWC1WbG5haHF0c3lCXzk3RFIwZGtXSDBMUm9sY3lYV1IzbtIBmAFBVV95cUxQWjdRdzVpTDRwZU1fSmxmSTA3RHAzQ2ZnNGVYMkFvamhad0dMNlBsVHlWM1dOdThRSzkwaDdncnpzZzU1Zk4zWmwzNnhvT1YtVnNlcXBKb2pPVVJ3dTJhbkdEcFJEcFZTcmR4UGpPWU91UGNydzFjUVFJTHluVUdHQVhyQUo0LXQzTGQtdkw4cWp6T1I2NlU1YQ?oc=5",
+      "published": "2026-05-21T07:00:00+00:00",
+      "publisher": "El Periódico",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Escribano (EM&E) invertirá 50 millones en una nueva planta industrial en Alovera (Guadalajara) &nbsp;&nbsp; El Periódico",
+      "verification": "A validar"
+    },
+    {
+      "id": "b01b1de5db0cf1",
+      "title": "Escribano invertirá 50 millones en su mayor planta en Guadalajara y creará 300 empleos",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZ25MbFl1QTNybjZ0UXl1U1ZkdHRkS3VObDNZcjR6TW1TTEVEblBscTR3ZU84Z3M2RFhTSlRrZ000X3ltTmFFM2pTNnhhRTlTM2N6TkY3OXpJRkhtalIyUWdQNEp6Vk9GQk9EVkdmdmk3NWRaREFpYlUyQ1RNZUQ4S18zNFFnY1lfNE12anRYZjlxeGNTSDJITXd4V0x1Y0VuOFZhOEtBd0ptMFZraVBwUGoteHp5bUxVUXVldE5nTzhMTnQ3ejktT294TnhscFdoSE1CbHNiY1BsSVJ3cHNPWlBnZEpULUJ10gHTAUFVX3lxTE9mT19uNHRCV2dNX05UZmFSS1FyeGhZdXY4a1Rxc0w2M09GaTgtMDlQck93WVFTeElvVjRqVm95eHNvbEdfckI0N1d0d3c2T2xfdnVtMTNnbDc0Y29PLWJTcW5EREFvaU1HalZoNkNCaWw0U01QRHUwZkdUOXMwMWpKMU9PZjdhRzJBUVA5SXR0RllTY19PVlhLOFZLNjQycVg5OU1zdTROUTRFZ2I2a3lpWTNmdldwNEZaXzlyWklRLTNnWm5xM2w4a3RKbHNWM29mUjg?oc=5",
+      "published": "2026-05-21T07:00:00+00:00",
+      "publisher": "El Economista",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Escribano invertirá 50 millones en su mayor planta en Guadalajara y creará 300 empleos &nbsp;&nbsp; El Economista",
+      "verification": "A validar"
+    },
+    {
+      "id": "27a8020fd64487",
+      "title": "EM&E abrirá una nueva planta industrial de 42.000 metros cuadrados en Guadalajara",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOElfdmp2cHNDSFduc2JOTmtvdkEtTEpVZ3ZoVm43ckFwblR3QTc4dzJWSDZqamxseEpBS2hhWFJYM1JOQlA4V2t1ZHRqbW9xRGdvTjk0NEpyV0FKR0ZYQ3JrVnNXS0tuYTc3TnR1QUFsVTgxSHU2Y203aTRpN2tqLW5SNGVOTnc2NFNvT1A1dXR0UUxlQjZ0Y3VudFZtcGctaThIT1lPYjRCSkNsWE1PNk41aGNyRlpnbGZpdXlIbkRiRkE1LWc?oc=5",
+      "published": "2026-05-21T07:00:00+00:00",
+      "publisher": "Infodefensa",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "EM&E abrirá una nueva planta industrial de 42.000 metros cuadrados en Guadalajara &nbsp;&nbsp; Infodefensa",
+      "verification": "A validar"
+    },
+    {
+      "id": "18b2139f5a2534",
+      "title": "Escribano abrirá en Guadalajara su mayor fábrica para atender el 'boom' de contratos militares",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTmVrOF9lWVl0Z3V4eDRyQWQtb2xrTEVRNXl1MzdiSkdSVmNBeWszTWN0aUs3UzhkUVBpMWZyMVQtdUlVNHlQWHZlRTZhX0d6eEREVDF3eFk0SEF5azJPb01qYWc2VWdFRFM2cXZCcUU2TnhtQW5PaDVoMEtManR6emQ3SjJiYjJ3ZG9DVXF5VmRTWmpyejV1aExITGluOUpDU1VzYjlqY3dHU25KUjNzbmhOVFpzclp3X3dUZVZENHhtX2w3dTFiMUctR1lSWjRabGxLajlURUM0eFlpemd3?oc=5",
+      "published": "2026-05-21T07:00:00+00:00",
+      "publisher": "20 Minutos",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Escribano abrirá en Guadalajara su mayor fábrica para atender el 'boom' de contratos militares &nbsp;&nbsp; 20 Minutos",
+      "verification": "A validar"
+    },
+    {
       "id": "67c5210e851530",
       "title": "France Innovation Plasturgie 2026 : Vitis Valorem valorise les sarments de vigne",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQOUpsY2V5cHd2aThFcEVsX2R1LTJPUlhFYURuSWVhZ1dEWk1ZWkdNamZjTjZmZG1ZZmQ4cXd6OVZScGJqTEJ2b296TmkyU1JhUVVKRnNCcmlRSkY0ZXFWWTZSM2FtTHVoQXdHY1dwRHY3RnhDUTFUTFpScFk5WVp5VkhLWUVnOTRveFpqaHdFMFRuQ3puMzBOZHVheFZlTGpGOHdLUVNXZFF1X0I4eU1zOUVlMHNiRk9mcm9rTEdzZ0Jvdk51Q2VHbTFRbG9LaTJJUFJLMDAwOFZ0Vl8xX2d2MVo2RXM0YzVKQlYtaTVtTGRJWGlGN0RySm52TUtqaFNNWlpzX2tRbUpwQUd5Q0VXV0FSWl9yQVNGNlkwajVB?oc=5",
@@ -4743,14 +4666,14 @@
       "verification": "A validar"
     },
     {
-      "id": "2c90be712b912a",
-      "title": "Etermar Energia: Investimento industrial está à espera dos leilões de eólica \"offshore\"",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUmd2ejBVTkh3ckM5dmgxSFk2R19RcXNvT09LbENVeEhTVk4zQng1Y1FYSmdhMGp1QVljZkhvU0ZGZ2NMU1FnSy1WY1lLUVJVVThUUGRxbjMtYVA0WVFvMXlfVDlndklCbnREMGg5TFotVG5BNVM1V25xS0Rnd0ptbGY2OEtEQkhQcTRlTzh1VFMtQkcyR3pkT05UOTBpbXhYUmE3TjFQZTd1NHZHMmNGdklzN08zYWJnLXFMQWtuSGJFN0E2STVCbm9Ka1hlUC1hMTIwNnRuaEk?oc=5",
-      "published": "2026-05-18T07:00:00+00:00",
-      "publisher": "Jornal de Negócios",
-      "country": "Por confirmar",
-      "sector": "Energia e logística",
-      "summary": "Etermar Energia: Investimento industrial está à espera dos leilões de eólica \"offshore\" &nbsp;&nbsp; Jornal de Negócios",
+      "id": "ff091a9fbf8b1f",
+      "title": "France Innovation Plasturgie 2026 : Fanuc répond à plus de 80% des besoins d’injection",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVklSRjlHZ2pwZHY2M201aXd0T0txMzN0X19VZmM2Q2dSTDAyelZOVUhhWTVOYlg0c0NBWkFvREhtN0hPZW8wdThiUmJGbXJHQTNIYmNjZERmOTVBQ2F0VWplSDF4Yld4NVFscm1JSWp5ZDFxRGNkaW1iTzlMZFM1aGFZeXhxbjdycjNTelIwZmFncmdieENTbi1raTlqdHdDQWxHVmgxMjAwTk5vMVdIbHBRUnI3ZkNXYUJ4VzFtT3QtRWNiekFuM3FNSk9JRkFkekdBdTJvNU5VNVhyaWdkMW9SQQ?oc=5",
+      "published": "2026-05-17T07:00:00+00:00",
+      "publisher": "L'Usine Nouvelle",
+      "country": "França",
+      "sector": "Plásticos e injeção",
+      "summary": "France Innovation Plasturgie 2026 : Fanuc répond à plus de 80% des besoins d’injection &nbsp;&nbsp; L'Usine Nouvelle",
       "verification": "A validar"
     },
     {
@@ -4919,6 +4842,17 @@
       "verification": "A validar"
     },
     {
+      "id": "87a361a3c7b9bf",
+      "title": "Formaspack abrirá una nueva fábrica en Cantabria con una inversión de 9,5 millones",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWlZZMk1XNWhpNzc3QjJ5WVpRbldINEJFajI3SW42Y3ZnOXRfNzNmYjRhWUhwS1B0dWwwbU5zRFNaa2VRbEw3OGJRUHVKSXVjamdDRERBWU0zbE9hLVN2dXk3SjctMEpVUTluWTFPTnotYjJRZHdBdl9DemlIdTNybXZfYkRlcTVSNUZYc3JleWlaRXhBRnNfazlrdVV0UE5KWnhYVl9ReGFmbjJESk1KRmpGa2VrSTJacVRnMDFRZkFCeGdDN0NSSHlnbVRaQQ?oc=5",
+      "published": "2026-05-01T07:00:00+00:00",
+      "publisher": "El Diario Montañés",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Formaspack abrirá una nueva fábrica en Cantabria con una inversión de 9,5 millones &nbsp;&nbsp; El Diario Montañés",
+      "verification": "A validar"
+    },
+    {
       "id": "3331fcc8e6eabb",
       "title": "France Innovation Plasturgie 2026 : le Critt Polymères, Arburg et Simcon s’associent pour accompagner les transformateurs dans l’intégration de recyclé",
       "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNZm5ZcXRVVjhSQlJzWm40Q0ZsdHQwNmhrY0Y3dGl3cjhEQTNTOENxeFZzTFBISE13SjM2UmpZYzF0eVl6U0gyT2dPeDJ1NHRjc1lDVmF2MnV4Wmphakc3SE1CRGw1YTZTOURTZWhTUjRlN2dVd2p6bTJFSE9oR3EzcVFJX1NTTWMzTW5ocmlRZ0NzLUFZUGZuLU1YaHJyckdOQ3daY0EwWkQ5cHdKVGg3TGZYZGNndF9ZSWtza2tIRXVoeFExX3VQZXhwTlF3cnlSZVBMdU5kbVJ5blJUdnlGdjhYSExaN05TXzhHOE9ac3lUN3pBbU1ueXdRaTFQMXFVcGhQZ3ByMTd0cldTd1pqamVSSjRlUThMYjMxWm44THJZT0ZQNzlvSkVqbGRNSDNQdXVUX2VpeGxEYjdoMlRHa295cnYtZGJTWmtUeS1QMndXQTJhMGJWTVlCQXlYRGhmZGJtZjlXSmJ5eVA4aXhVUmZpMXVES2ZG?oc=5",
@@ -4960,17 +4894,6 @@
       "country": "Por confirmar",
       "sector": "Embalagem",
       "summary": "CGP Berry investit 2,4 M€ pour révolutionner le packaging carton et séduire les vignerons &nbsp;&nbsp; Le Berry Républicain",
-      "verification": "A validar"
-    },
-    {
-      "id": "5f8d7f2fbe3775",
-      "title": "Un géant chinois débourse 689 millions de dirhams à Tanger",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPazdsM0Q1bkdCbkRlcVAtZDN6OGk1RHktTVV2bk5UQTduQW4xOGRyTVE1WURBY2hTTEgwVXg2MXc5NlBiaU9Xa1R2Ykc1WHZmdWdjZU01ZFQxMENqZWRkRzRpODRHNDYxbmhDRWlQVzkyMU9zSnlxUG1Db0xjUW9uNHBuR3VxUms?oc=5",
-      "published": "2026-04-27T07:00:00+00:00",
-      "publisher": "Bladi.net",
-      "country": "Marrocos",
-      "sector": "Indústria geral",
-      "summary": "Un géant chinois débourse 689 millions de dirhams à Tanger &nbsp;&nbsp; Bladi.net",
       "verification": "A validar"
     },
     {
@@ -5081,6 +5004,17 @@
       "country": "Por confirmar",
       "sector": "Plásticos e injeção",
       "summary": "Tissemsilt : lancement imminent d’une usine de pièces plastiques automobiles &nbsp;&nbsp; Autobip.com",
+      "verification": "A validar"
+    },
+    {
+      "id": "57616ca5908eac",
+      "title": "Keyter Group presenta oficialmente su nueva fábrica en Lucena como referente europeo en climatización industrial tras una inversión de más de 50 millones",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTUhnMG1DN2V0ZFozSXJGc0lsb0x1ckhVRzBWUFdMbTVjajhCRnVSRE94XzVjN2hLcC1FSnpKQnFTSWZ6VllTS05lckxoSjlkajhNQzYteVJKdExKNFBueXBjN3hBNlBRaTB6S3E5UlFOYmhwcWQtcmgtQjM2YVBpRWZpNnZIenhqbWJsbjdFRDRmeFczczl5Qkk1M0ZWSkR5RXpqWUE5eVFlYUdwYlZoUS1Na0pCUGxkM2w5cklMMk9IYlQ5VWVZRXBjQXQwUlNmcE9na3ctX3V4Ym1wMzVNNG9tOUZnaTJBdGE5WnhpejdoLXRpdUItT3dWVWFycmU5Q2l4aFAwY2U0R0dXbmZJOW9SU2RVek9VV2JZ0gGgAkFVX3lxTE1WVXVua25xMkxRWmphQ3ptSHJic2NqRmwyMEIyUVRUTHE4T1Jkd21ob1ZvaUk3MDEzR1Z0ZmFYRHprYlBuYzVVbjNiWHFlSGhyNTFvNHRJVXZ6eU9TanA5ek5DZ1FwZzk5R05KZ29Zd0hpa3Q0R24xS0FGQko2OHA3OVB0SFE1ODRYOC1FSDE1cE1SbE9xaVZDcE1jaWpGYnByaEdOd3B0OFNlMVhIWGdWV2tuMWFyRHhvTWxKbEYwdHVvOGVxb1F1YTNuTlVYaVN1UzM0VHVrVmtBdnBreTNwdEl1V1EtSlk0ZlJoUHVpUjdmRi12TElzREt4azRMdWxrd0ZQdDIzSElRU25waDNVSkFtRDlPcmZYV0hicUo1Qg?oc=5",
+      "published": "2026-04-14T07:00:00+00:00",
+      "publisher": "Subbética Hoy",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Keyter Group presenta oficialmente su nueva fábrica en Lucena como referente europeo en climatización industrial tras una inversión de más de 50 millones &nbsp;&nbsp; Subbética Hoy",
       "verification": "A validar"
     },
     {
@@ -5260,17 +5194,6 @@
       "verification": "A validar"
     },
     {
-      "id": "cf7f3c357382af",
-      "title": "Les bonnes nouvelles de l’industrie",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMVVpcFNZWmk2RDNTYUpjc09ycngwNlNDVHhHRnlRdHZKZmN5UDE2RXBLWExnaTdpb2NKZi16bmFYb0Y1RC02MnU2ZmdKZUp3MTU3TzljLVlQUHBwbWNOYldSMlZ3SFBwQjVBdm1xNHlXdHBOUF82Sm9zaGJpS2d5Xw?oc=5",
-      "published": "2026-03-02T08:00:00+00:00",
-      "publisher": "La French Fab",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Les bonnes nouvelles de l’industrie &nbsp;&nbsp; La French Fab",
-      "verification": "A validar"
-    },
-    {
       "id": "45da9d14e1a4e8",
       "title": "Brasil destina 13.600 millones de euros al sector industrial hasta 2026",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZjJ1SXFaVndhZlJXTlhZc05GcGxZLXdiRktKUTBBOEE3WmVaZzVCTW1WYXpmdVNmX0IzLTM5RExod0l6Z3R6M19hUkdiMFBSYzZhQUxZNzBLZHgtR0o1b0wyM3FmcXUzV1V3MVdoSkVYdmF3WDJTYl9weWlvZXV4enBUTFh4NDdPbDk0NEdzeEFzOVp1Z05teGtWMXRxaUNYOVlqWWZiM2hPa01rYkV1QnJ6dFEzQUEyc3Y2TdIBwgFBVV95cUxNSnJ3V3Z3WFNGLWhMQzRmamppVVBIY3I1UzhvekFFQ2lFUEhlelBkOHhsUFk1M3FIUGdTQ3N5ZmpsdDBiVHhfOTlYVnZEcllRdjllc0ZEbXFNQWN4cGZLWlkxb0pWcDA1cjlUNzNWV3lTZnRkdXZza0hqTy1BcVlZV3dtVnIxOE44WlBLNjc0NXVQQlZZUGVQQzV0Uk10NEZkZHM1ZkJKblJaTy05d05vdVFUOHhOZmFVZW5oZ3NNUVJNQQ?oc=5",
@@ -5367,6 +5290,17 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "Safran étend son site du Creusot pour renforcer sa capacité industrielle &nbsp;&nbsp; Aerocontact.com",
+      "verification": "A validar"
+    },
+    {
+      "id": "000f4ca6bf9fa8",
+      "title": "The DEKO: La inversión de US$40 millones que transformará el turismo de negocios en Punta Cana",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmdzVUtsaHA1dENZOFZUOWJ6X1JiWF9zNHJUVUV0bS1XRXlvX1pZRk53NHZjejJoRWkzQ0dEU3JRR3c2Y3RrNjgzbE50UmFKTDFMcm1iQUktbGV4NUdncU40UXlRUUVoeEh5MnJRc3NBbGFDNk1aOHNkd2k4bHJaQWpLZFY4MWV5ZWt30gGQAUFVX3lxTE1NMkIybFo1WFUtVEtRcDRxSEg4MHJRTmxZLUZiZXBLcUVpTzBYOXdoSnltMHFINmJaakY5RDdTdWp2WFZWR0pyRXI3OVEyeGFSclNrMHBjcG82VHc1alp3Zkx5Rlc2SkhvVFlxdEtsaTNfQ1NTbmRObF83S2d4aUdsQmRYRG1PRC1ZVmdUT28xMg?oc=5",
+      "published": "2026-02-04T08:00:00+00:00",
+      "publisher": "El Nacional — La voz de todos",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "The DEKO: La inversión de US$40 millones que transformará el turismo de negocios en Punta Cana &nbsp;&nbsp; El Nacional — La voz de todos",
       "verification": "A validar"
     },
     {
@@ -5711,17 +5645,6 @@
       "verification": "A validar"
     },
     {
-      "id": "5a3bf1598e489a",
-      "title": "Obernai. L’anglais Loadhog a investi 13 millions d’euros pour créer sa première usine en Europe",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdWxEWWlQcHJzZC1pM3RMWk5YMUp6N2p6QkxmajBWMFhaYURUMm9mdzU5ZFBsS0xkd3h2bkVTdm9kVGNEeVdFaWJMRHhRUzVXQUowSXRyMzNRR3dGTDVfRUFmWkRDZUg2QjBoTm1taWNha3Zsc29KaVd5emxWZ2cwRE5kM2pSaUVVQVBBc2c4SGdUODByV1JXckk3dHpnNTBLSktUUHIyUGs0Ri1VbHhLLXAxbEh6bmZnOFVRZ3pjXzJtRXM?oc=5",
-      "published": "2025-10-17T07:00:00+00:00",
-      "publisher": "Les Dernières Nouvelles d'Alsace",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Obernai. L’anglais Loadhog a investi 13 millions d’euros pour créer sa première usine en Europe &nbsp;&nbsp; Les Dernières Nouvelles d'Alsace",
-      "verification": "A validar"
-    },
-    {
       "id": "111dd384fb2a91",
       "title": "Matériaux. Ostrea inaugure sa première usine de fabrication de matériaux bas-carbone à partir de coquillages recyclés",
       "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPaU5tMkluOWxQblZleHlaVUhuOVowU3REeHVJQUQ0czYyMjVLRFM3NEtIN2VtQml6MzBRMkt3ZWVJUWFCOVdBcWIwWWlycnNVQlRrempobkVuMzFQTlZHRnJVUzlQMVhZQWFjQU01SE5xWjJiZmVSalotaWRJOXB2ZnFBeVNxanh6TkNjR01uMEVXRE9jTDY1RkVaNmtjMklzY25LMjhqdGE4bzBYN0g4T3pXWmR0cWlMSWEtY0JhS3NkY1Vhei1LRUhwblk4RjQycDczc2lWZTN6Q3VmOXNjY2NqUTBLeDlRV2JwZ3o2U0phTFpVV2l1SDYydWVoVzd2UEwwSldwUGdsWDFVRkVSMk9xa2JEbFVmMUh0NFZkendFUUtyMWt1bnl0RlMyTDlkRUpkdWVlbmQ?oc=5",
@@ -5730,17 +5653,6 @@
       "country": "França",
       "sector": "Indústria geral",
       "summary": "Matériaux. Ostrea inaugure sa première usine de fabrication de matériaux bas-carbone à partir de coquillages recyclés &nbsp;&nbsp; Ouest-France",
-      "verification": "A validar"
-    },
-    {
-      "id": "ffc477ac6b3d10",
-      "title": "L’entreprise VDLI design plastique à Montoire ne freine pas ses ambitions",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMkpkUE41WFVHd2JWb1hiZnBOVHQ5dXZCVHRyQ1dqNFJNekdyQTY3ZC1VdkxMVDYxVVdOZHRfcm9pWThnSHd0R1Zoc015UlRRWmNNbHpENFZzUDRERV9MWVV0NVZURl9CdFVRWjF1czRydVdROXZVVEJLeXVNb0ZkLVBNdUwtYVdpTTFDNnV0UmRBR2xHVHdVdzJ3bXk1UHFLTjUwaXEzVVFLNUxDRDNjNjZZNlppb081dThLa0JmeWQzeFYwS1FNR1U5dVZxa3hvV1ZWZFhDU3czbmUzY2JsaFhlOHhUQUFxMGNxOTJYLUJKX19y?oc=5",
-      "published": "2025-10-07T07:00:00+00:00",
-      "publisher": "lanouvellerepublique.fr",
-      "country": "Por confirmar",
-      "sector": "Plásticos e injeção",
-      "summary": "L’entreprise VDLI design plastique à Montoire ne freine pas ses ambitions &nbsp;&nbsp; lanouvellerepublique.fr",
       "verification": "A validar"
     },
     {
@@ -5928,17 +5840,6 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "SK Tec amplía planta en Irapuato con inversión de 19.8 mdd y generación de 80 empleos &nbsp;&nbsp; Boletines Dependencias",
-      "verification": "A validar"
-    },
-    {
-      "id": "cf4bf5e19f5f12",
-      "title": "A vendre, usine bien située : le plasturgiste CEP vend son site de Thiers pour se relancer",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZlU5U1B2SEZ6NEZUUjFYWWJmSzZ3WDE2eFRoemFDTjVlZzFGbHBRbi1QSmtKTHc4VEczNWY3LVItMjNMUF9rTllhMFhVM0tVWktYQkktV0JYWWRMeGFNR3c4eVREM21LRVJ3OFBVQTRDdDJvWGVYNUp3UGRrLWJqbkJoTU9MUUdxbDdmdEgwSmpRWXYzd1NLdHBBcUtiVlozbW80TkQ3dHJUYkRlWmtNTVpmSENwRUJRUWRQWHBKWFlZZk5OS0thWEFPVUZsdW1TTVdtQV8xV3VCZ3FBNVAtSHk3YnYzeTdseEtXWEtndnZKNWg0Z011dG5ZNmxfM3c?oc=5",
-      "published": "2025-06-25T07:00:00+00:00",
-      "publisher": "Le Parisien",
-      "country": "França",
-      "sector": "Indústria geral",
-      "summary": "A vendre, usine bien située : le plasturgiste CEP vend son site de Thiers pour se relancer &nbsp;&nbsp; Le Parisien",
       "verification": "A validar"
     },
     {
@@ -6228,28 +6129,6 @@
       "verification": "A validar"
     },
     {
-      "id": "8027b69eca2c48",
-      "title": "ENGEL moldea el futuro de la industria del plástico en México",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc1BpbzdQMXc1a0l3WVBUVHVQWXpkN3pfN1RZYjk2UEtfUFhVN0JLRVcwVlVyVU9pOHNac3BKS05qa0NUb3JvRDYxdWFHb2ZLZDViN2pLamlucjE2OE1menplejlKaC1WdDU5RVdfTmFkVWlwbE52amY3VnFBX3EtdVBGdVFTdFVVeVNubXkxeEpka0EyZlVKaFpzY28?oc=5",
-      "published": "2025-04-01T07:00:00+00:00",
-      "publisher": "MexicoIndustry",
-      "country": "Internacional",
-      "sector": "Plásticos e injeção",
-      "summary": "ENGEL moldea el futuro de la industria del plástico en México &nbsp;&nbsp; MexicoIndustry",
-      "verification": "A validar"
-    },
-    {
-      "id": "e4f3d1697f22ce",
-      "title": "Injection : Engel étend sa gamme de presses",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzR6QnZmdmZQQU5naTdDNTVGWW9KQ0FNUGRLRlBMTWNiTnlyYjZIbXdHdDNVZ2ZmUDNVXzhrTnR4V0F2ajJEQXhJWnYycWN1aGlIckgycVZDY1VlWTVPN2QyZ284Yk9FMjl6THE3bmpYaVQ5YVlCLUg2ajg0dkloN3N5LUFTVmoxSG5yT1ZCeGxzQQ?oc=5",
-      "published": "2025-03-27T07:00:00+00:00",
-      "publisher": "L'Usine Nouvelle",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Injection : Engel étend sa gamme de presses &nbsp;&nbsp; L'Usine Nouvelle",
-      "verification": "A validar"
-    },
-    {
       "id": "f1de80fdf9e4b6",
       "title": "Engel inaugura una nueva planta en México para maquinaria de moldeo de plástico",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQk81VWF2bXhpSVpPMFMzM3g4bVdJQ2pIbUZCOTk1TnJsVi0wQUdyS0FhSEF4VEJZZlBnTjlETEV3WXVFSERPdVY4b2txVk5HY3cyZEZOcjhqeWM0UVoxX2xJUkFSc3U1U2tkb2pMM3hYaWl6TnRUQkRLMXpzS0gzbm04Tjhzc2h4bG1JUnpTV2g2d9IBkgFBVV95cUxPUWN4bC1TOXVBaUdIT3N6ems5MFhtZ2dBVkFVTzZ2eVRuejVDdVRCQXN4M2VHRzRPcjVzWHRHRTg0NXRDZW01VUxuRTJnU212V05rblB6ODRMVmNVM2ZnTFEtYUhSNG1rX2lKaWx1SGd1QkppSk5yNlRieHoxNjM0UmlfbFpmZ0VuUmRoRmR0SmdGUQ?oc=5",
@@ -6280,6 +6159,17 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "En Alsace, Hartmann double sa capacité de production pour le marché de l’incontinence &nbsp;&nbsp; L'Usine Nouvelle",
+      "verification": "A validar"
+    },
+    {
+      "id": "4be74bb9c029f1",
+      "title": "Baisse de rentabilité, carnets de commandes en berne... La plasturgie française tourne au ralenti",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1ZXTXVLaHJCT3NWaWJmZjhFd19uN2RZanZSQzZuRW84TFBjMjJqQU1NOS1sa0Z1b1FFc2dZcDR6RWtWMU1BUV80REw4N193WHZRRHF4aG42bFptLUNJcHRFMGZob2xwbEwwMHNkVzhsVDFfTGNRWkpETThtVUptRHY5cUFOWk81dnI5d2VFaWlsVEZzNW82c19GRkFqNGhla2xOYXQ2SE9id295c0xrZ0x4S3AzSF9NNFlxYlRSZHBXVUs5NVNDU1p4WHZmeXpCUWJQaVdYOGJlQQ?oc=5",
+      "published": "2025-01-17T08:00:00+00:00",
+      "publisher": "L'Usine Nouvelle",
+      "country": "França",
+      "sector": "Plásticos e injeção",
+      "summary": "Baisse de rentabilité, carnets de commandes en berne... La plasturgie française tourne au ralenti &nbsp;&nbsp; L'Usine Nouvelle",
       "verification": "A validar"
     },
     {
@@ -6602,17 +6492,6 @@
       "verification": "A validar"
     },
     {
-      "id": "4315faf43f6f17",
-      "title": "Sesé refuerza su negocio industrial con la compra de Kit Online",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmJjRWQyYXFhdzJueDhkdDdsMUhXVExnSmt4UlI3bHhWaVltbzM4blRKZ1hEVnVUaEF0LU5JUjVaaXhJZjl2ZFg2NF96NmRuOTZDRXNRZGU1VmpsRFI4MGpaSnNha1dZamNETnhTNUplUVlzQkFuM1R6LW1SMjRSYjZPWEswczlLMUZ1TmhEWm5XcWlFbmVpcUphUGZDdWsxampZcEhxRjVmWFM30gGyAUFVX3lxTFB6RTZGMFpNLWZxTzVSa0lkTTUwQmtmVVZnVEVWbjQxTl9GRkR4dC1abDdqTENtYzdZM0RyYURLa2gxcVF0dVNRbkJZOU1NZnZHNGczblJmT2RPTmZOWXpmMUNBRUxXZnU4UmE4cGJVZjhUV1VMOUdSY05hMTk3eW9hY2tmeS10Z243Sk4tTno4MEc5NW1IVFIyMXp4TzByWEVIb0gtZzdiR0djLW5BOFoyYnc?oc=5",
-      "published": "2024-05-21T07:00:00+00:00",
-      "publisher": "El Periódico de Aragón",
-      "country": "Por confirmar",
-      "sector": "Indústria geral",
-      "summary": "Sesé refuerza su negocio industrial con la compra de Kit Online &nbsp;&nbsp; El Periódico de Aragón",
-      "verification": "A validar"
-    },
-    {
       "id": "be3e5132bccb22",
       "title": "ENGEL anuncia inversión para expandir operaciones en Querétaro",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ3EyeTdfNGRlT2JRVGEtUXRKR1VrQ0cxUXc1dV9aVFBoSzRnSkdJYWZvLVZBSzBtdWtwRE4xSFpyOEZoQlRxUDVhbHFYUjlvZnlQbWluVTV2UTk3NVRSNUlvMGJsd21PX2ZfcmZKZWx6ZXRXYThrMmxRcjFyMDc5blpfXzN1N1ZFaGlIcUlzNjV1YjdZUm9IdVp2YVdwZkt2cWVEaHdjOXJqbk40YUtLbGdVN2RRWG5IencxWmthdU9uYlU?oc=5",
@@ -6643,17 +6522,6 @@
       "country": "Por confirmar",
       "sector": "Indústria geral",
       "summary": "Bobitech s’aventure sur le terrain des travaux publics &nbsp;&nbsp; Bref Eco",
-      "verification": "A validar"
-    },
-    {
-      "id": "7ece50e3250a49",
-      "title": "BYD dit non au Maroc : l’usine de batteries électriques de Tanger Tech abandonnée",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYndXbDZGak5iNG5YanFUWWlCVzYtUkY3RExFRUxXSDRCZWZqaUtWZi0yZmN3LS1STWJITHBJNzNhM3VOWjJnajdSTmp3LXlMSUllTGUxZ0pOaFQ1VHlSWmFGNUlXQVpfVFY3M3Ewbi1zWHZLdWtfSVU2UzBTS282ckxFLWNwV2F2aFNiaVBJV1pYenFGMmtpd1hXSFZyejRNck1BcQ?oc=5",
-      "published": "2024-04-02T07:00:00+00:00",
-      "publisher": "Bladi.net",
-      "country": "Marrocos",
-      "sector": "Indústria geral",
-      "summary": "BYD dit non au Maroc : l’usine de batteries électriques de Tanger Tech abandonnée &nbsp;&nbsp; Bladi.net",
       "verification": "A validar"
     },
     {
@@ -6716,10 +6584,10 @@
       "title": "Castilla y León impulsa la industria agroalimentaria con una inyección de 70 millones de euros en nuevas ayudas",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJay04SFlxMEFVWHltS1hKZUtqWlVpaUJHNVZPSTRmbllzdkcydzV2T1BiR1JYdDlMNG9mVmdaU0p4bXVZcDZXLWdWUGJzMmJMTmFLOWRSY3RTWTRlRHMtUmZJb2lFX3BFZE1tS2R2S2FCZw?oc=5",
       "published": "2024-02-02T08:00:00+00:00",
-      "publisher": "agronewscastillayleon.com",
+      "publisher": "Agronews Castilla y León",
       "country": "Por confirmar",
       "sector": "Plásticos e injeção",
-      "summary": "Castilla y León impulsa la industria agroalimentaria con una inyección de 70 millones de euros en nuevas ayudas &nbsp;&nbsp; agronewscastillayleon.com",
+      "summary": "Castilla y León impulsa la industria agroalimentaria con una inyección de 70 millones de euros en nuevas ayudas &nbsp;&nbsp; Agronews Castilla y León",
       "verification": "A validar"
     },
     {
@@ -6932,17 +6800,6 @@
       "verification": "A validar"
     },
     {
-      "id": "f0b39c911b9ed3",
-      "title": "Plasturgie : en Charente, Ideal Standard cède la place à Triple C",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVU1ldHc0MDFva3VKVUlHcjZRT3FEWE9VVG5vUXBWb2RFd0ZFQkM3OFFOQTlHNkYyZEVCOWJJWVYyYXBUUmRTVkUyaXFqdXl6OEk3OUI4UXhYUnFuNzc2OWV3S2gtcWx1RHp2MWk5U1V1MDA1Q2Z1aklCaVZoT1c1WkdXNEFZVm1ucUxDb1k0Q2NySENBaUd2ZlNibmpRcHBUandHZTNaMTZIMUl6amd5ckFIT2lGNG95S0RfTFNMRFhZNTA?oc=5",
-      "published": "2023-06-06T07:00:00+00:00",
-      "publisher": "Les Echos",
-      "country": "Por confirmar",
-      "sector": "Plásticos e injeção",
-      "summary": "Plasturgie : en Charente, Ideal Standard cède la place à Triple C &nbsp;&nbsp; Les Echos",
-      "verification": "A validar"
-    },
-    {
       "id": "eda3f7533ededd",
       "title": "Exo-s va por su tercera ampliación",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92NzFYcmVZMW1vZERCMFRfS0EySUtjam9hV0lEZ3BtaEZjQlBiZjJlblpkRlFwNjRpWkpsdkNvc1pXRUx3cnNVa2RZanMzRmk4T2hGeWp0VEFES3ByMnJZazdfZmdMbjl0NEhpckwxWE1lcnJ0LUpkUFRoOA?oc=5",
@@ -6987,6 +6844,17 @@
       "verification": "A validar"
     },
     {
+      "id": "63ac1e116020ed",
+      "title": "Industrie du chocolat : Omnipar renforce son outil industriel",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN3ZuTi1sLUQzemdKUWRFRzNRN1p5bXo0S1loN2VoOWN4SUFZZ3VManlIbGRsSDFQOTl0SG5VTFRFc1NaeEpHcm5McnotZGUyeENmUkRhWTZ5MTNsS2FCTi13ZFVrMnpsM3p6ZDNmVUgtNGZLam1naUstamhYOHBtVTRrd3ZoeXdTcGJqM2dyR044QQ?oc=5",
+      "published": "2023-03-28T07:00:00+00:00",
+      "publisher": "LesEco.ma",
+      "country": "Por confirmar",
+      "sector": "Indústria geral",
+      "summary": "Industrie du chocolat : Omnipar renforce son outil industriel &nbsp;&nbsp; LesEco.ma",
+      "verification": "A validar"
+    },
+    {
       "id": "3babad77355039",
       "title": "Plásticos Syncotech suspende pagos con una deuda de 16 millones",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVXpzMGdUdUZkcnFjUFkteFdrQXNQTHhiWDNlV1pDMTVLZlNJZmJaWUl4cjktTXVSM2IzR0NzbXR5cXpYTC0zWkpXQmFOQ2hMMVlaUnpyR3ZRS255dXpVOThaZjlEQy1uSmZlR3E3cDhwclluZTB1YkZtVWNnTjJ2clJCV3Vwd3RJYWU5UFRuOURkR1A2TWZqRVBkY3N0cmllQmVzOHg5RkpVNXg1TzRvOUo2a1IwbzNZX3V6VVFCWTRLWTJQN1dBZzJ3TmZQdHZ1MW9DbjJR?oc=5",
@@ -7006,17 +6874,6 @@
       "country": "França",
       "sector": "Automóvel",
       "summary": "Automobile. À Rennes, l’usine Stellantis-PSA verdit ses usages et se prépare à l’électrique &nbsp;&nbsp; Ouest-France",
-      "verification": "A validar"
-    },
-    {
-      "id": "32f1680d8ddcef",
-      "title": "Tunisie : baisse de -4,6% des investissements industriels déclarés en 2022",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUF4VmlZZHIyOGlLV2tlYXZXRTVZYWFYNDd0cXlZOENVM1oxckRBSnk3a2VKeUlLSGg3M19PZ2JEYUZtTDZhNGVoN3kyVEdMTUFFeHhnMzcxT1VIZHd6dHNfZnkwOW9JdTNFSHVKYTRydzdwS3NiOUtMcnR3dTJsakc1bm5XVGZiLWJiSDV6aS1LWnJJZllFOTZOZmpVTGpkbDJ1MDgyNWlPZDNDRFNIaA?oc=5",
-      "published": "2023-01-10T08:00:00+00:00",
-      "publisher": "Kapitalis",
-      "country": "Tunísia",
-      "sector": "Indústria geral",
-      "summary": "Tunisie : baisse de -4,6% des investissements industriels déclarés en 2022 &nbsp;&nbsp; Kapitalis",
       "verification": "A validar"
     },
     {
@@ -7108,14 +6965,14 @@
       "verification": "A validar"
     },
     {
-      "id": "18ef160a94c524",
-      "title": "Injection plastique : Faiveley Plast se réorganise et devient FaiveleyTech",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3R3aWg0b3pxRG9JX3ROcEI3YkwzcDhIN3ZmRUMzRmJ3SzY1bUxMdl9RNmZ1Z2cyNHd3cGh6OGhQbXZJNmNoMDdCb053blVkZ1QwVG0tMkV3U2dHMDBNbjR0b3NQdWdrd1FoRHF4VGlPLVVyeXRsV2VTWjFWYU5BWGlEWQ?oc=5",
-      "published": "2022-09-12T07:00:00+00:00",
-      "publisher": "Premium Beauty News",
+      "id": "888ba92367d3d9",
+      "title": "Lactips inaugure sa nouvelle usine",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEhkN1JXUEEyNGhqNl9XT2V5MmwwQjFUQy1uWVRvY21KRlI0Wm0wY0ZlSnNLeE9iZ1ROemRmQ2R4TlZhc3l2NTJRODU5SDY5NFgxZ242cDY5cjd4c21XQndtM0pyd2thVTI0MVVoLTd0ZFh1Slo4cFkwU1ZKbUFPZ1VCNXVJcG03dFhtOVJMZWIyeXc5N0xiQ1FFRTVaREJpenM4?oc=5",
+      "published": "2022-09-09T07:00:00+00:00",
+      "publisher": "Bref Eco",
       "country": "Por confirmar",
-      "sector": "Plásticos e injeção",
-      "summary": "Injection plastique : Faiveley Plast se réorganise et devient FaiveleyTech &nbsp;&nbsp; Premium Beauty News",
+      "sector": "Indústria geral",
+      "summary": "Lactips inaugure sa nouvelle usine &nbsp;&nbsp; Bref Eco",
       "verification": "A validar"
     },
     {
@@ -7237,17 +7094,6 @@
       "country": "Marrocos",
       "sector": "Automóvel",
       "summary": "Industrie automobile: le turc Martur Fompak inaugure une nouvelle usine à Tanger d’un coût de 340 millions de dirhams &nbsp;&nbsp; Le360 - Le média des actualités du Maroc",
-      "verification": "A validar"
-    },
-    {
-      "id": "730bef3cf2578a",
-      "title": "Industrie automobile : le turc Martur Fompak International se renforce à Tanger",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVhOcTA1OHRXNzdLMnRNRnlFV0pfWUJGOXM3bjI1QnZQQ3h2aGZyZHpjVFR2LTZOMzRBVXNrQTVDUURmYlQ2T01uZU1VT216ZWJoQ2xOeHc4T1lRUjdZbmp4NWZzUkdZcE1HYkRfTW84SktqLV9Kc29BWE1penlGVG1Hdks0LTFYQ1o5empJWUdfYkVNd0hlN1EwRVFfZ2NFZ2ZOU2EzeFExSHA2dlpRTldiaC0yb1ctb3V5YWNMSQ?oc=5",
-      "published": "2022-03-01T08:00:00+00:00",
-      "publisher": "Telquel.ma",
-      "country": "Marrocos",
-      "sector": "Automóvel",
-      "summary": "Industrie automobile : le turc Martur Fompak International se renforce à Tanger &nbsp;&nbsp; Telquel.ma",
       "verification": "A validar"
     },
     {
@@ -7438,17 +7284,6 @@
       "verification": "A validar"
     },
     {
-      "id": "42f50628139ae0",
-      "title": "Tanger : Nouvelle usine du Sud-coréen Hands Corporation pour un investissement de 4,3 MMDH",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2lTS19LbWVpdmVRV0hxQlV2NnBhaW8zcmI2SU43MUtfM2ZMdEtuT3Zxd2V6X1d2WVV5TlNxZkFILTh2bmJJZGVvRVhjcE1xbkhuSk4xZjI4TWpQenJGYkZwckdqYUt6NFNOWHNmYTVNaVBQWDBqTURYbXl2NjZKMmU3T0lJRXpMSThNWjRhRG92eDQyT1E?oc=5",
-      "published": "2020-01-15T08:00:00+00:00",
-      "publisher": "Yabiladi.com",
-      "country": "Marrocos",
-      "sector": "Indústria geral",
-      "summary": "Tanger : Nouvelle usine du Sud-coréen Hands Corporation pour un investissement de 4,3 MMDH &nbsp;&nbsp; Yabiladi.com",
-      "verification": "A validar"
-    },
-    {
       "id": "66377750492537",
       "title": "Industrie automobile : L’usine du groupe Hands inaugurée à Tanger",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaE9VRlpmd21veEZyNkFEMnR4UXlsU1ZfaFU4d2dRTWE1SmtTZjJBOGpUWnhQaXlJVXlFbXU2X1dsVkMxTXI5TlUtRUhGWlJrU0ROTzdBSlltWnNBbWpNNTFKcTlac2I2QjVaanlSanp4bGtWTmczTUwza0hZZmd0aFNKN0RNRnFFUXViYWh3?oc=5",
@@ -7523,17 +7358,6 @@
       "country": "Marrocos",
       "sector": "Automóvel",
       "summary": "Industrie automobile : Nouvel investissement à 100 MDH à Tanger &nbsp;&nbsp; Infomédiaire",
-      "verification": "A validar"
-    },
-    {
-      "id": "97b31247825cc8",
-      "title": "Plasturgie. Une nouvelle usine pour Sylneo en 2021",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWUpVd1ZvQVoxVnpTZVQ5VTVEQVVlSjlPTk5wMEM4OWg2dFM1ZlV6Y2lqY205bmFXeThURUNKd1lYN3ptMXlVVWhwSXY1NzdVVzkyOUdod2RaNmlsOHFiTE9QbmV1TkZwakxRendPRkY0MTQzbjJXWTF4dGplX2RlUERLV3J5MkY1X1Rlc0dlZmJ3WXFqWEJzcXhteURfQkJkMndpYmk3VVEtblk5dE1CWGZKcDNnNzNFMk5wZ19qajNCX214c0h0MGk0YlMyVS1wSzBjZS05cWhmVDRPUUE?oc=5",
-      "published": "2019-04-10T07:00:00+00:00",
-      "publisher": "Ouest-France",
-      "country": "França",
-      "sector": "Plásticos e injeção",
-      "summary": "Plasturgie. Une nouvelle usine pour Sylneo en 2021 &nbsp;&nbsp; Ouest-France",
       "verification": "A validar"
     },
     {
@@ -7691,17 +7515,6 @@
       "verification": "A validar"
     },
     {
-      "id": "b1e7142957509c",
-      "title": "MB-Spritzgusstechnik apuesta por la tecnología de inyección de Negri Bossi",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUVzemY5MWhQVUFPZnp5UlhXSHpac0FSMzFvOVBqQlV5cDlZX2VxazhuNmQwbE0tVmVDX2dNSVN2MndDOGowbXpBdXl6cVR5a3pYdWh4TWxDenFUQWJFcS01MktMVklKSUNRSjQ5MTJqZzdqTUdKN01oUG8ySjdmSnpSSzFpWFpFMlJNbmpoZ3Z4VW5MYjU0TUdvbnJxOTZiRmUxRndBcHMzTHhMcXdfeFlsdWpyR3hwWjVvN2J4WWV2ZWM?oc=5",
-      "published": "2017-01-16T08:00:00+00:00",
-      "publisher": "Interempresas Media",
-      "country": "Por confirmar",
-      "sector": "Plásticos e injeção",
-      "summary": "MB-Spritzgusstechnik apuesta por la tecnología de inyección de Negri Bossi &nbsp;&nbsp; Interempresas Media",
-      "verification": "A validar"
-    },
-    {
       "id": "3bb834f7da2047",
       "title": "A Besançon, le plasturgiste Plast-Moulding s’inscrit dans l’usine du futur",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObVB6blpzajJrYlZqTS1MbkRRYlBjSVN3Qk5xeW5qNnI5UWstb0pGWUlod1drNVJsTkhlNm5PMUlZTWlIYzg1UTlrdUZPdE5uX1VwWGhPX0tLaGVKNjFLdnNsS3RxQXlUZWd2V2FqYUdJUUFuZ05UT0F4X1F3TkduWFlWRzR3VTBCNEJLYk5DLXB1MndvckFtXzRtc2RDWXQ2aExTb3R3bXVyZw?oc=5",
@@ -7735,6 +7548,17 @@
       "verification": "A validar"
     },
     {
+      "id": "5f0e57e84bc5b4",
+      "title": "Plastique. Sablé Injection amorce la pompe du recrutement",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1RoYkMzU201N2ZqdW91VHVUemNGbWgtcVZ1ZmN3VTBPcVBwWDVOaWo3cjFiWlhEQ004blJjMWRuNU9ucDEtcldOREx4SXEtbTBRTVhCVEtKbmVvVmxlZlBzOTV2RnVFNHVuektZRzlvcXQtQy0xblp2VUF4T3pyVmc2RTBaVVN6R0I5M1NCSTFKQks4SC1WVkZPNHZyRE1aTTc3akk1VHVxeGNE?oc=5",
+      "published": "2016-11-17T08:00:00+00:00",
+      "publisher": "Ouest-France",
+      "country": "França",
+      "sector": "Plásticos e injeção",
+      "summary": "Plastique. Sablé Injection amorce la pompe du recrutement &nbsp;&nbsp; Ouest-France",
+      "verification": "A validar"
+    },
+    {
       "id": "04c4a8c0a34fe0",
       "title": "BHTC México inaugura fábrica en Guanajuato",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONXcxSnlqOVNCRFpvWVEyT3pmS0c3VXlsLU1DYm42Wmp3WUlwdXlEeWVJVVExaFlkVS1PaE5jcFQzVVdaOENEN3dZVnZKR1JMTDBOajUybXJ4WFAwWl9Gc0RXYmM4T0NNRzlfNkdzaUdxVDJaWDVQUUdCSHdfbGZkcy1lSm00QTM3Nk1lTmREUTVwdWl5NmU2QVZEd2huLUpnZlFsVUxtcE9LVUpWeWVqTg?oc=5",
@@ -7743,6 +7567,17 @@
       "country": "Internacional",
       "sector": "Indústria geral",
       "summary": "BHTC México inaugura fábrica en Guanajuato &nbsp;&nbsp; El Universal",
+      "verification": "A validar"
+    },
+    {
+      "id": "abfd7c5a612ca4",
+      "title": "Inauguration à Tanger de la première usine de TE Connectivity pour le secteur automobile en Afrique",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcWlMQWdjQ3dQY1FPQzBKQ0ZPMHg2cHF1TlF5bW1EWllXQVF4QTVWVm1ueGJSWllMYkp6RHlmcUJTdmNHbXp0bnkzd1d6MTZXYVJhV3VIYzVOS1I1Rk5pYzhCTFhMMlJUU0xYUkxxSGhwc2dKRGFFZFEyWWplbU05MVA2TWpMT2c3dEl6U1VjQ3RFWDNHR2s3TzZmQjluc2RKVFhCR1YzNXZBd0lkTXJJUXA5RHdfdzFBakZ4MmpvRzdxUVBHTU1Ud1U2OU8wTVBMbmc?oc=5",
+      "published": "2016-01-20T08:00:00+00:00",
+      "publisher": "La Vie éco",
+      "country": "Marrocos",
+      "sector": "Automóvel",
+      "summary": "Inauguration à Tanger de la première usine de TE Connectivity pour le secteur automobile en Afrique &nbsp;&nbsp; La Vie éco",
       "verification": "A validar"
     },
     {
